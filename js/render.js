@@ -27,7 +27,7 @@ const filterConfig = {
     "SUKTAM": {
         broadMatch: ["Suktam"],
         children: [
-            { label: "PURUSHA", value: "Purusha" }, { label: "SRI", value: "Sri" },
+            { label: "PURUSHA", value: "Purusha" }, { label: "SRI", value: "Sri Suktam" },
             { label: "NARAYANA", value: "Narayana" }, { label: "MEDHA", value: "Medha" },
             { label: "BHU", value: "Bhu" }, { label: "NILA", value: "Nila" },
             { label: "BHAGYA", value: "Bhagya" }, { label: "DURGA", value: "Durga" },
@@ -63,8 +63,10 @@ const filterConfig = {
         broadMatch: ["Prarthana"],
         children: [
             { label: "GANAPATI", value: "Ganapati Prarthana" },
-            { label: "KSHAMA", value: "Kshama" },
-            { label: "DEVI APARADHA", value: "Aparadha" }
+            { label: "KSHAMA", value: "Kshama Prarthana" },
+            { label: "DEVI APARADHA", value: "Aparadha" },
+            { label: "GAYATRI", value: "Gayatri" },
+            { label: "SWASTI", value: "Swasti" }
         ]
     },
     "UPANISHAD": {

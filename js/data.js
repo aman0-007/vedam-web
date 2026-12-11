@@ -23,6 +23,8 @@ const vedasData = [
         title: "Sri Rudram Namakam",
         description: "Salutations to Rudra, the roaring storm.",
         txtUrl: `${TXT_PATH}/sri-rudram-namakam.txt`,
+        hiUrl: `${MEANING_PATH}/sri-rudram-namakam-hi.txt`,
+        enUrl: `${MEANING_PATH}/sri-rudram-namakam-en.txt`,
         hoverColor: "var(--bauhaus-slate)", // Ash / Bhasma
         cardShape: "bg-shape-21", // Speed lines for the roaring storm
         bgSvg: `${SVG_PATH}/adiyogi-bg.svg`,
@@ -34,6 +36,8 @@ const vedasData = [
         title: "Sri Rudram Chamakam",
         description: "Fulfillment of desires through Rudra.",
         txtUrl: `${TXT_PATH}/sri-rudram-chamakam.txt`,
+        hiUrl: `${MEANING_PATH}/sri-rudram-chamakam-hi.txt`,
+        enUrl: `${MEANING_PATH}/sri-rudram-chamakam-en.txt`,
         hoverColor: "var(--bauhaus-rust)", // Earthy / Rudraksha
         cardShape: "bg-shape-18", // Stepped Ziggurat (building desires)
         bgSvg: `${SVG_PATH}/rudra-bg.svg`,
@@ -352,7 +356,6 @@ const vedasData = [
         cardShape: "bg-shape-12", // Horizon line (Peace / Resolution)
         tags: ["Generic", "Prarthana", "Rudram"]
     },
-    // --- BRAND NEW ADDITIONS (31-34) ---
     {
         id: "31",
         title: "Devi Aparadha Kshamapana Stotram",
@@ -374,7 +377,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/isha-upanishad-en.txt`,
         hoverColor: "var(--bauhaus-slate)", // Deep Structure / Knowledge
         cardShape: "bg-shape-7", // Crossing beams (Cosmic Web)
-        tags: ["Generic", "Upanishad", "Isha"] // Fits generally into ALL 
+        tags: ["Generic", "Upanishad", "Isha"]
     },
     {
         id: "33",
@@ -385,7 +388,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/mandukya-upanishad-en.txt`,
         hoverColor: "var(--bauhaus-indigo)", // Consciousness / Deep Mind
         cardShape: "bg-shape-17", // Target / Concentric circles for OM
-        tags: ["Generic", "Upanishad", "Mandukya"] // Fits generally into ALL
+        tags: ["Generic", "Upanishad", "Mandukya"]
     },
     {
         id: "34",
@@ -451,5 +454,27 @@ const vedasData = [
         bgSvg: `${SVG_PATH}/ganesh-bg.svg`,
         iconSvg: `${SVG_PATH}/ganesh-icon.svg`,
         tags: ["Ganesha", "Suktam", "Wednesday"]
+    },
+    {
+        id: "39",
+        title: "Sarva Devatha Gayatri",
+        description: "Sacred Gayatri mantras invoking multiple Vedic deities.",
+        txtUrl: `${TXT_PATH}/sarva-devatha-gayatri.txt`,
+        hiUrl: `${MEANING_PATH}/sarva-devatha-gayatri-hi.txt`,
+        enUrl: `${MEANING_PATH}/sarva-devatha-gayatri-en.txt`,
+        hoverColor: "var(--bauhaus-mustard)", // Solar radiance & illumination
+        cardShape: "bg-shape-9", // Orbit ring representing universal deities
+        tags: ["Generic", "Mantra", "Prarthana"]
+    },
+    {
+        id: "40",
+        title: "Swasti Vachaka Sloka",
+        description: "Auspicious Vedic benedictions invoking peace and universal well-being.",
+        txtUrl: `${TXT_PATH}/swasti-vachaka-sloka.txt`,
+        hiUrl: `${MEANING_PATH}/swasti-vachaka-sloka-hi.txt`,
+        enUrl: `${MEANING_PATH}/swasti-vachaka-sloka-en.txt`,
+        hoverColor: "var(--bauhaus-teal)", // Calmness & auspicious harmony
+        cardShape: "bg-shape-25", // Quadrant petals (benediction/offering)
+        tags: ["Generic", "Prarthana", "Mantra"]
     }
 ];

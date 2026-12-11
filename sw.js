@@ -1,6 +1,6 @@
 // sw.js
 
-const CACHE_NAME = 'vedam-v15'; // Bumped version to ensure new SVGs are cached
+const CACHE_NAME = 'vedam-v16';
 
 const ASSETS_TO_CACHE = [
     './',
@@ -32,7 +32,7 @@ const ASSETS_TO_CACHE = [
     // Brand Assets
     './assets/favicon.svg',
 
-    // Background & Icon SVGs (Updated)
+    // Background & Icon SVGs
     './assets/svgs/adiyogi-bg.svg',
     './assets/svgs/bhairav-bg.svg',
     './assets/svgs/devi-bg.svg',
@@ -91,6 +91,8 @@ const ASSETS_TO_CACHE = [
     './assets/txts/hanuman-chalisa.txt',
     './assets/txts/sri-gananayakashtakam.txt',
     './assets/txts/ganesha-suktam.txt',
+    './assets/txts/sarva-devatha-gayatri.txt',
+    './assets/txts/swasti-vachaka-sloka.txt',
 
     // Meaning Files
     './assets/meanings/durga-suktam-hi.txt',
@@ -142,7 +144,15 @@ const ASSETS_TO_CACHE = [
     './assets/meanings/narayana-suktam-hi.txt',
     './assets/meanings/narayana-suktam-en.txt',
     './assets/meanings/vishnu-suktam-hi.txt',
-    './assets/meanings/vishnu-suktam-en.txt'
+    './assets/meanings/vishnu-suktam-en.txt',
+    './assets/meanings/sarva-devatha-gayatri-hi.txt',
+    './assets/meanings/sarva-devatha-gayatri-en.txt',
+    './assets/meanings/sri-rudram-namakam-hi.txt',
+    './assets/meanings/sri-rudram-namakam-en.txt',
+    './assets/meanings/sri-rudram-chamakam-hi.txt',
+    './assets/meanings/sri-rudram-chamakam-en.txt',
+    './assets/meanings/swasti-vachaka-sloka-hi.txt',
+    './assets/meanings/swasti-vachaka-sloka-en.txt'
 ];
 
 self.addEventListener('install', (event) => {

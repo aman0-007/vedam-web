@@ -221,7 +221,7 @@ const vedasData = [
         title: "Mahishasura Mardini Stotram",
         description: "Hymn praising Goddess Durga, slayer of Mahishasura.",
         txtUrl: `${TXT_PATH}/mahishasura-mardini-stotram.txt`,
-        hoverColor: "var(--bauhaus-coral)",
+        hoverColor: "var(--bauhaus-brick)", // Fierce fired-brick red
         cardShape: "bg-shape-10", // Heavy right-angled triangle
         bgSvg: `${SVG_PATH}/devi-bg.svg`,
         tags: ["Devi", "Stotram", "Friday"]
@@ -292,7 +292,7 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/shiva-panchakshara-stotram.txt`,
         hiUrl: `${MEANING_PATH}/shiva-panchakshara-stotram-hi.txt`,
         enUrl: `${MEANING_PATH}/shiva-panchakshara-stotram-en.txt`,
-        hoverColor: "var(--bauhaus-mustard)",
+        hoverColor: "var(--bauhaus-saffron)", // Saffron / renunciate's robe
         cardShape: "bg-shape-5", // Isometric Diamond
         bgSvg: `${SVG_PATH}/trishool-bg.svg`,
         iconSvg: `${SVG_PATH}/shiv-tilak-icon.svg`,
@@ -340,8 +340,8 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/sri-suktam.txt`,
         hiUrl: `${MEANING_PATH}/sri-suktam-hi.txt`,
         enUrl: `${MEANING_PATH}/sri-suktam-en.txt`,
-        hoverColor: "var(--bauhaus-magenta)",
-        cardShape: "bg-shape-17", // Target / Lotus center
+        hoverColor: "var(--bauhaus-peach)", // Soft lotus-gold glow
+        cardShape: "bg-shape-32", // Concentric rainbow arches (rising abundance / lotus petals)
         bgSvg: `${SVG_PATH}/devi-bg.svg`,
         tags: ["Devi", "Suktam", "Friday"]
     },
@@ -352,8 +352,8 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/kshama-prarthana.txt`,
         hiUrl: `${MEANING_PATH}/kshama-prarthana-hi.txt`,
         enUrl: `${MEANING_PATH}/kshama-prarthana-en.txt`,
-        hoverColor: "var(--bauhaus-teal)",
-        cardShape: "bg-shape-12", // Horizon line (Peace / Resolution)
+        hoverColor: "var(--bauhaus-aqua)", // Calm water
+        cardShape: "bg-shape-35", // Triple sine waves (peace / resolution)
         tags: ["Generic", "Prarthana", "Rudram"]
     },
     {
@@ -363,8 +363,8 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/devi-aparadha-kshamapana-stotram.txt`,
         hiUrl: `${MEANING_PATH}/devi-aparadha-kshamapana-stotram-hi.txt`,
         enUrl: `${MEANING_PATH}/devi-aparadha-kshamapana-stotram-en.txt`,
-        hoverColor: "var(--bauhaus-pink)", // Compassion / Mother
-        cardShape: "bg-shape-22", // Hollow window (Opening the heart)
+        hoverColor: "var(--bauhaus-orchid)", // Compassion / Mother
+        cardShape: "bg-shape-31", // Venn rings (the bond between devotee and Mother)
         bgSvg: `${SVG_PATH}/devi-bg.svg`,
         tags: ["Devi", "Stotram", "Prarthana", "Friday"]
     },
@@ -375,8 +375,8 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/isha-upanishad.txt`,
         hiUrl: `${MEANING_PATH}/isha-upanishad-hi.txt`,
         enUrl: `${MEANING_PATH}/isha-upanishad-en.txt`,
-        hoverColor: "var(--bauhaus-slate)", // Deep Structure / Knowledge
-        cardShape: "bg-shape-7", // Crossing beams (Cosmic Web)
+        hoverColor: "var(--bauhaus-steel)", // Blueprint / deep structure
+        cardShape: "bg-shape-33", // Diagonal lattice mesh (all-pervading fabric)
         tags: ["Generic", "Upanishad", "Isha"]
     },
     {
@@ -386,8 +386,8 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/mandukya-upanishad.txt`,
         hiUrl: `${MEANING_PATH}/mandukya-upanishad-hi.txt`,
         enUrl: `${MEANING_PATH}/mandukya-upanishad-en.txt`,
-        hoverColor: "var(--bauhaus-indigo)", // Consciousness / Deep Mind
-        cardShape: "bg-shape-17", // Target / Concentric circles for OM
+        hoverColor: "var(--bauhaus-periwinkle)", // Consciousness / Deep Mind
+        cardShape: "bg-shape-40", // Aperture dial (shifting states of awareness)
         tags: ["Generic", "Upanishad", "Mandukya"]
     },
     {
@@ -397,8 +397,8 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/nama-ramayana.txt`,
         hiUrl: `${MEANING_PATH}/nama-ramayana-hi.txt`,
         enUrl: `${MEANING_PATH}/nama-ramayana-en.txt`,
-        hoverColor: "var(--bauhaus-orange)",
-        cardShape: "bg-shape-27", // Typographic Bars (Sequences / Story progression)
+        hoverColor: "var(--bauhaus-sand)", // Warm epic-manuscript parchment
+        cardShape: "bg-shape-29", // Skyline bars (chapters rising one after another)
         bgSvg: `${SVG_PATH}/vishnu-bg.svg`,
         iconSvg: `${SVG_PATH}/vishnu-tilak-icon.svg`,
         tags: ["Rama", "Stotram", "Thursday"]
@@ -410,8 +410,8 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/vishnu-suktam.txt`,
         hiUrl: `${MEANING_PATH}/vishnu-suktam-hi.txt`,
         enUrl: `${MEANING_PATH}/vishnu-suktam-en.txt`,
-        hoverColor: "var(--bauhaus-blue)", // Blue perfectly represents Vishnu (the cosmic ocean/sky)
-        cardShape: "bg-shape-20", // Massive Rising Semi-Circle (Represents a rising cosmic presence)
+        hoverColor: "var(--bauhaus-sky)", // Vishnu's sky / cosmic ocean
+        cardShape: "bg-shape-38", // Isometric cube (omnipresence in every dimension)
         bgSvg: `${SVG_PATH}/vishnu-bg.svg`,
         iconSvg: `${SVG_PATH}/vishnu-tilak-icon.svg`,
         tags: ["Vishnu", "Suktam", "Thursday"]
@@ -424,7 +424,7 @@ const vedasData = [
         hiUrl: `${MEANING_PATH}/hanuman-chalisa-hi.txt`,
         enUrl: `${MEANING_PATH}/hanuman-chalisa-en.txt`,
         hoverColor: "var(--bauhaus-orange)", // Saffron/Orange representing Bajrangbali
-        cardShape: "bg-shape-10",
+        cardShape: "bg-shape-36", // Eight-point compass star (radiant strength)
         bgSvg: `${SVG_PATH}/ram-darbar-bg.svg`,
         iconSvg: `${SVG_PATH}/hanuman-gada-icon.svg`,
         tags: ["Hanuman", "Chalisa", "Tuesday"]
@@ -436,8 +436,8 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/sri-gananayakashtakam.txt`,
         hiUrl: `${MEANING_PATH}/sri-gananayakashtakam-hi.txt`,
         enUrl: `${MEANING_PATH}/sri-gananayakashtakam-en.txt`,
-        hoverColor: "var(--bauhaus-yellow)", // Represents wisdom, auspicious beginnings, and the golden glow (Taptakanchana)
-        cardShape: "bg-shape-4", // Archway (Symbolizing an auspicious entry/beginning)
+        hoverColor: "var(--bauhaus-sunflower)", // Golden glow (Taptakanchana)
+        cardShape: "bg-shape-37", // Harlequin sawtooth (eight interlocking verses)
         bgSvg: `${SVG_PATH}/ganesh-bg.svg`,
         iconSvg: `${SVG_PATH}/ganesh-icon.svg`,
         tags: ["Ganesha", "Ashtakam", "Wednesday"]
@@ -450,7 +450,7 @@ const vedasData = [
         hiUrl: `${MEANING_PATH}/ganesha-suktam-hi.txt`,
         enUrl: `${MEANING_PATH}/ganesha-suktam-en.txt`,
         hoverColor: "var(--bauhaus-coral)", // Red/Coral matches Ganesha
-        cardShape: "bg-shape-13", // Grounded circular corner shape
+        cardShape: "bg-shape-34", // Quarter-circle tile quilt (playful, rounded, auspicious)
         bgSvg: `${SVG_PATH}/ganesh-bg.svg`,
         iconSvg: `${SVG_PATH}/ganesh-icon.svg`,
         tags: ["Ganesha", "Suktam", "Wednesday"]
@@ -462,8 +462,8 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/sarva-devatha-gayatri.txt`,
         hiUrl: `${MEANING_PATH}/sarva-devatha-gayatri-hi.txt`,
         enUrl: `${MEANING_PATH}/sarva-devatha-gayatri-en.txt`,
-        hoverColor: "var(--bauhaus-mustard)", // Solar radiance & illumination
-        cardShape: "bg-shape-9", // Orbit ring representing universal deities
+        hoverColor: "var(--bauhaus-lavender)", // Luminous, universal
+        cardShape: "bg-shape-39", // Orbital atom (many deities circling one source)
         tags: ["Generic", "Mantra", "Prarthana"]
     },
     {
@@ -473,8 +473,8 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/swasti-vachaka-sloka.txt`,
         hiUrl: `${MEANING_PATH}/swasti-vachaka-sloka-hi.txt`,
         enUrl: `${MEANING_PATH}/swasti-vachaka-sloka-en.txt`,
-        hoverColor: "var(--bauhaus-teal)", // Calmness & auspicious harmony
-        cardShape: "bg-shape-25", // Quadrant petals (benediction/offering)
+        hoverColor: "var(--bauhaus-sage)", // Calm, harmonious
+        cardShape: "bg-shape-30", // Fading halftone dots (blessings dissolving outward)
         tags: ["Generic", "Prarthana", "Mantra"]
     }
 ];

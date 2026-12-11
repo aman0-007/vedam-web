@@ -1,6 +1,6 @@
 // sw.js
 
-const CACHE_NAME = 'vedam-v16';
+const CACHE_NAME = 'vedam-v17';
 
 const ASSETS_TO_CACHE = [
     './',

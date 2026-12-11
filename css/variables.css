@@ -20,12 +20,26 @@
     --bauhaus-pink: #E91E63;
     --bauhaus-mint: #00BFA5;
 
-    /* NEW: Striking Architectural Colors */
+    /* Striking Architectural Colors */
     --bauhaus-mustard: #E1A100; /* Deep, vintage industrial yellow */
     --bauhaus-rust: #C34A2C;    /* Earthy oxidized iron/terracotta */
     --bauhaus-slate: #546E7A;   /* Cool structural steel blue-gray */
     --bauhaus-violet: #651FFF;  /* Sharp, electric geometric purple */
     --bauhaus-crimson: #BA1126; /* Deep, bold Soviet-poster red */
+
+    /* NEW: Gallery-Print Palette (mid-tone, so dark text stays readable on hover flood) */
+    --bauhaus-saffron: #FF9F1C;     /* Warm temple-flag orange-gold */
+    --bauhaus-sunflower: #FFD23F;   /* Bright poster gold */
+    --bauhaus-peach: #FFB38A;       /* Soft clay-pink warmth */
+    --bauhaus-brick: #D1495B;       /* Rosy fired-brick red */
+    --bauhaus-orchid: #B565A7;      /* Dusty print-shop magenta-purple */
+    --bauhaus-lavender: #B8A1F0;    /* Pale, airy violet */
+    --bauhaus-periwinkle: #7C83FD;  /* Soft electric blue-violet */
+    --bauhaus-steel: #4F8FBF;       /* Industrial blueprint blue */
+    --bauhaus-sky: #5BC0EB;         /* Clear drafting-table sky */
+    --bauhaus-aqua: #1EA896;        /* Oxidized copper green-blue */
+    --bauhaus-sage: #84A98C;        /* Muted botanical green */
+    --bauhaus-sand: #D4A373;        /* Warm kraft-paper tan */
 
     /* Typography */
     --font-main: 'Jost', sans-serif;

@@ -133,31 +133,53 @@
     opacity: 0.1; /* Slightly lighter so it doesn't overwhelm text */
 }
 
-/* Shape 8: A heavy stark pillar taking up the right third */
+/* Shape 8: Fluted Column (was a plain pillar): vertical flutes with a capital and a base */
 .bg-shape-8 {
-    width: 30%;
+    --c: var(--card-hover-color);
+    width: 32%;
     height: 100%;
     top: 0;
     right: 0;
+    background-color: transparent;
+    background-image:
+        linear-gradient(var(--c), var(--c)),
+        linear-gradient(var(--c), var(--c)),
+        repeating-linear-gradient(90deg, var(--c) 0, var(--c) 10px, transparent 10px, transparent 16px);
+    background-repeat: no-repeat, no-repeat, repeat;
+    background-size: 100% 16px, 100% 16px, 100% 100%;
+    background-position: 0 0, 0 100%, 0 0;
 }
 
-/* Shape 9: A thick hollow architectural ring bleeding off top-left */
+/* Shape 9: Double Orbit Ring (was a single ring): outer band, thin inner ring, and a satellite */
 .bg-shape-9 {
+    --c: var(--card-hover-color);
     width: 220px;
     height: 220px;
     top: -60px;
     left: -60px;
+    border: 36px solid var(--c);
     border-radius: 50%;
     background-color: transparent;
-    border: 45px solid var(--card-hover-color);
+    background-image: radial-gradient(circle at 76% 76%, var(--c) 11px, transparent 12px);
+}
+ 
+.bg-shape-9::after {
+    content: "";
+    position: absolute;
+    inset: 14px;
+    border: 6px solid var(--c);
+    border-radius: 50%;
 }
 
-/* Shape 10: Heavy Right-Angled Triangle anchored top-left */
+/* Shape 10: Contour Triangle (was a solid triangle): bands stepping out from the corner */
 .bg-shape-10 {
+    --c: var(--card-hover-color);
     width: 220px;
     height: 220px;
     top: 0;
     left: 0;
+    background-color: transparent;
+    background-image: repeating-linear-gradient(135deg, var(--c) 0, var(--c) 22px, transparent 22px, transparent 44px);
     clip-path: polygon(0 0, 100% 0, 0 100%);
 }
 
@@ -177,49 +199,99 @@
     );
 }
 
-/* Shape 12: A bold, stark horizontal horizon line cutting through the middle */
+/* Shape 12: Retro Sunset (was a flat horizon bar): a sun sliced into shrinking stripes */
 .bg-shape-12 {
+    --c: var(--card-hover-color);
+    --slice: linear-gradient(
+        to bottom,
+        #000 0, #000 55px,
+        transparent 55px, transparent 58px,
+        #000 58px, #000 67px,
+        transparent 67px, transparent 72px,
+        #000 72px, #000 80px,
+        transparent 80px, transparent 87px,
+        #000 87px, #000 93px,
+        transparent 93px, transparent 102px,
+        #000 102px, #000 106px,
+        transparent 106px
+    );
     width: 100%;
-    height: 50px;
-    top: 55%;
+    height: 110px;
+    top: 50%;
     left: 0;
+    background-color: transparent;
+    background-image: radial-gradient(circle at 75% 55px, var(--c) 49px, transparent 50px);
+    -webkit-mask-image: var(--slice);
+    mask-image: var(--slice);
 }
 
-/* Shape 13: A quarter-circle glued to the bottom-right corner */
+/* Shape 13: Bullseye Quarter (was a plain quarter circle): rim, hollow band, solid core */
 .bg-shape-13 {
+    --c: var(--card-hover-color);
     width: 180px;
     height: 180px;
     bottom: 0;
     right: 0;
     border-radius: 180px 0 0 0;
+    background-color: transparent;
+    background-image: radial-gradient(
+        circle at 100% 100%,
+        var(--c) 0, var(--c) 24px,
+        transparent 24px, transparent 48px,
+        var(--c) 48px, var(--c) 180px
+    );
 }
 
-/* Shape 14: An inverted half-circle dropping from the center ceiling */
+/* Shape 14: Stage Curtain Dome (was an inverted half-circle): valance bar plus draped folds that fade */
 .bg-shape-14 {
+    --c: var(--card-hover-color);
     width: 240px;
-    height: 120px;
+    height: 130px;
     top: 0;
     left: 50%;
     transform: translateX(-50%);
     border-radius: 0 0 240px 240px;
+    background-color: transparent;
+    background-image:
+        linear-gradient(var(--c), var(--c)),
+        repeating-linear-gradient(90deg, var(--c) 0, var(--c) 14px, transparent 14px, transparent 28px);
+    background-repeat: no-repeat, repeat;
+    background-size: 100% 16px, 100% 100%;
+    background-position: 0 0, 0 0;
+    -webkit-mask-image: linear-gradient(to bottom, #000 45%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 45%, transparent 100%);
 }
 
-/* Shape 15: A sharp, dramatic chevron pointing inwards from the left wall */
+/* Shape 15: Chevron Columns (was one chevron): zig-zag arrow lines stacked across the left side */
 .bg-shape-15 {
-    width: 130px;
+    width: 150px;
     height: 100%;
     top: 0;
     left: 0;
-    clip-path: polygon(0 0, 100% 50%, 0 100%);
+    clip-path: none;
+    background-color: var(--card-hover-color);
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='60' viewBox='0 0 36 60'%3E%3Cpath d='M-6 0 L30 30 L-6 60' fill='none' stroke='black' stroke-width='12'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='60' viewBox='0 0 36 60'%3E%3Cpath d='M-6 0 L30 30 L-6 60' fill='none' stroke='black' stroke-width='12'/%3E%3C/svg%3E");
+    -webkit-mask-size: 36px 60px;
+    mask-size: 36px 60px;
+    -webkit-mask-repeat: repeat;
+    mask-repeat: repeat;
 }
 
-/* Shape 16: A stark mathematical plus/cross sign sitting in the bottom left */
+/* Shape 16: Plus Lattice (was one big plus): a tiled grid of crosses */
 .bg-shape-16 {
-    width: 150px;
-    height: 150px;
+    width: 170px;
+    height: 170px;
     bottom: -10px;
     left: -10px;
-    clip-path: polygon(35% 0%, 65% 0%, 65% 35%, 100% 35%, 100% 65%, 65% 65%, 65% 100%, 35% 100%, 35% 65%, 0% 65%, 0% 35%, 35% 35%);
+    clip-path: none;
+    background-color: var(--card-hover-color);
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cpath d='M16 6h8v10h10v8H24v10h-8V24H6v-8h10z'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cpath d='M16 6h8v10h10v8H24v10h-8V24H6v-8h10z'/%3E%3C/svg%3E");
+    -webkit-mask-size: 40px 40px;
+    mask-size: 40px 40px;
+    -webkit-mask-repeat: repeat;
+    mask-repeat: repeat;
 }
 
 /* Shape 17: Concentric Bauhaus Target / Bullseye (Top Right) */
@@ -258,14 +330,22 @@
     opacity: 0.08; /* Slightly lighter due to density */
 }
 
-/* Shape 20: Massive Rising Semi-Circle (Bottom Center) */
+/* Shape 20: Rising Sun with Rays (was a plain semi-circle): solid core, gap, then a fan of rays */
 .bg-shape-20 {
+    --c: var(--card-hover-color);
+    --gap: radial-gradient(circle at 50% 100%, #000 0, #000 46px, transparent 46px, transparent 58px, #000 58px);
     width: 240px;
     height: 120px;
     bottom: 0;
     left: 50%;
     transform: translateX(-50%);
     border-radius: 240px 240px 0 0;
+    background-color: transparent;
+    background-image:
+        radial-gradient(circle at 50% 100%, var(--c) 0, var(--c) 45px, transparent 46px),
+        repeating-conic-gradient(from -90deg at 50% 100%, var(--c) 0, var(--c) 6deg, transparent 6deg, transparent 15deg);
+    -webkit-mask-image: var(--gap);
+    mask-image: var(--gap);
 }
 
 /* Shape 21: Industrial Speed Lines (Vertical slice) */
@@ -296,22 +376,59 @@
     border-bottom: none;
 }
 
-/* Shape 23: Pure Geometric Hexagon (Center Right edge) */
+/* Shape 23: Nested Hexagons (was one hexagon): outer hex, hollow band, inner hex.
+   The hollow band is painted with the card background colour, so it reads as a cut-out. */
 .bg-shape-23 {
-    width: 180px;
-    height: 180px;
+    --hex: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+    width: 200px;
+    height: 175px;
     top: 20%;
     right: -40px;
-    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+    clip-path: var(--hex);
 }
-
-/* Shape 24: Heavy Structural L-Beam (Top Left) */
+ 
+.bg-shape-23::before,
+.bg-shape-23::after {
+    content: "";
+    position: absolute;
+    clip-path: var(--hex);
+}
+ 
+.bg-shape-23::before {
+    inset: 13%;
+    background-color: var(--bg-color);
+}
+ 
+.bg-shape-23::after {
+    inset: 29%;
+    background-color: var(--card-hover-color);
+}
+ 
+/* Shape 24: Nested L-Beams (was a single L): three concentric L outlines.
+   Cut-out layer uses the card background colour. */
 .bg-shape-24 {
-    width: 160px;
-    height: 160px;
+    width: 170px;
+    height: 170px;
     top: 0;
     left: 0;
     clip-path: polygon(0 0, 35% 0, 35% 65%, 100% 65%, 100% 100%, 0 100%);
+}
+ 
+.bg-shape-24::before,
+.bg-shape-24::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+ 
+.bg-shape-24::before {
+    background-color: var(--bg-color);
+    clip-path: polygon(6% 6%, 29% 6%, 29% 71%, 94% 71%, 94% 94%, 6% 94%);
+}
+ 
+.bg-shape-24::after {
+    background-color: var(--card-hover-color);
+    clip-path: polygon(14% 14%, 21% 14%, 21% 79%, 86% 79%, 86% 86%, 14% 86%);
 }
 
 /* Shape 25: Alternating Quadrant Circle (Classic Bauhaus Graphic) */
@@ -365,6 +482,200 @@
     border: 35px solid var(--card-hover-color);
     border-top: none;
     border-radius: 0 0 100px 100px;
+}
+
+/* Shape 29: Constructivist Skyline (stepped bars of different heights) */
+.bg-shape-29 {
+    width: 150px;
+    height: 150px;
+    bottom: 0;
+    left: 0;
+    background-color: transparent;
+    background-image:
+        linear-gradient(var(--card-hover-color), var(--card-hover-color)),
+        linear-gradient(var(--card-hover-color), var(--card-hover-color)),
+        linear-gradient(var(--card-hover-color), var(--card-hover-color)),
+        linear-gradient(var(--card-hover-color), var(--card-hover-color)),
+        linear-gradient(var(--card-hover-color), var(--card-hover-color));
+    background-repeat: no-repeat;
+    background-size: 24px 45%, 24px 75%, 24px 55%, 24px 100%, 24px 80%;
+    background-position: 0 100%, 30px 100%, 60px 100%, 90px 100%, 120px 100%;
+}
+
+/* Shape 30: Fading Halftone Dots (dots dissolve from the top-right corner) */
+.bg-shape-30 {
+    width: 75%;
+    height: 75%;
+    top: 0;
+    right: 0;
+    background-color: transparent;
+    background-image: radial-gradient(circle, var(--card-hover-color) 3.5px, transparent 4px);
+    background-size: 16px 16px;
+    -webkit-mask-image: linear-gradient(225deg, #000 0%, transparent 70%);
+    mask-image: linear-gradient(225deg, #000 0%, transparent 70%);
+    opacity: 0.3;
+}
+
+/* Shape 31: Venn Rings (two hollow rings overlapping) */
+.bg-shape-31 {
+    width: 210px;
+    height: 120px;
+    top: 28px;
+    right: 5px;
+    background-color: transparent;
+    background-image:
+        radial-gradient(circle at 35% 50%, transparent 38px, var(--card-hover-color) 38px, var(--card-hover-color) 52px, transparent 52px),
+        radial-gradient(circle at 65% 50%, transparent 38px, var(--card-hover-color) 38px, var(--card-hover-color) 52px, transparent 52px);
+}
+
+/* Shape 32: Concentric Rainbow Arches (banded semi-circle rising from the floor) */
+.bg-shape-32 {
+    width: 240px;
+    height: 120px;
+    bottom: 0;
+    right: -30px;
+    border-radius: 240px 240px 0 0;
+    background-color: transparent;
+    background-image: radial-gradient(
+        circle 120px at 50% 100%,
+        var(--card-hover-color) 0, var(--card-hover-color) 24px,
+        transparent 24px, transparent 48px,
+        var(--card-hover-color) 48px, var(--card-hover-color) 72px,
+        transparent 72px, transparent 96px,
+        var(--card-hover-color) 96px, var(--card-hover-color) 120px
+    );
+}
+
+/* Shape 33: Diagonal Lattice Mesh (fine woven lines that fade toward the top-left) */
+.bg-shape-33 {
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: transparent;
+    background-image:
+        repeating-linear-gradient(45deg, var(--card-hover-color) 0, var(--card-hover-color) 2px, transparent 2px, transparent 22px),
+        repeating-linear-gradient(-45deg, var(--card-hover-color) 0, var(--card-hover-color) 2px, transparent 2px, transparent 22px);
+    -webkit-mask-image: radial-gradient(circle at 100% 100%, #000 0%, transparent 75%);
+    mask-image: radial-gradient(circle at 100% 100%, #000 0%, transparent 75%);
+    opacity: 0.25;
+}
+
+/* Shape 34: Quarter-Circle Tile Quilt (classic Bauhaus tiling) */
+.bg-shape-34 {
+    width: 160px;
+    height: 160px;
+    bottom: 0;
+    right: 0;
+    background-color: transparent;
+    background-image:
+        radial-gradient(circle at 0 0, var(--card-hover-color) 38px, transparent 39px),
+        radial-gradient(circle at 100% 100%, var(--card-hover-color) 38px, transparent 39px);
+    background-size: 80px 80px;
+}
+
+/* Shape 35: Triple Sine Waves (SVG mask, so the colour still comes from the variable) */
+.bg-shape-35 {
+    width: 100%;
+    height: 120px;
+    bottom: 24px;
+    left: 0;
+    background-color: var(--card-hover-color);
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40' viewBox='0 0 80 40'%3E%3Cpath d='M0 20 Q20 0 40 20 T80 20' fill='none' stroke='black' stroke-width='8'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40' viewBox='0 0 80 40'%3E%3Cpath d='M0 20 Q20 0 40 20 T80 20' fill='none' stroke='black' stroke-width='8'/%3E%3C/svg%3E");
+    -webkit-mask-size: 80px 40px;
+    mask-size: 80px 40px;
+    -webkit-mask-repeat: repeat;
+    mask-repeat: repeat;
+}
+
+/* Shape 36: Eight-Point Compass Star */
+.bg-shape-36 {
+    width: 200px;
+    height: 200px;
+    top: 10px;
+    right: -30px;
+    clip-path: polygon(
+        50% 0%, 57.7% 31.5%, 85.4% 14.6%, 68.5% 42.3%,
+        100% 50%, 68.5% 57.7%, 85.4% 85.4%, 57.7% 68.5%,
+        50% 100%, 42.3% 68.5%, 14.6% 85.4%, 31.5% 57.7%,
+        0% 50%, 31.5% 42.3%, 14.6% 14.6%, 42.3% 31.5%
+    );
+}
+
+/* Shape 37: Harlequin Sawtooth (diamond zig-zag rows that fade upward) */
+.bg-shape-37 {
+    width: 100%;
+    height: 120px;
+    bottom: 0;
+    left: 0;
+    background-color: transparent;
+    background-image: conic-gradient(from -45deg at 50% 100%, var(--card-hover-color) 90deg, transparent 0);
+    background-size: 40px 40px;
+    -webkit-mask-image: linear-gradient(to top, #000 0%, transparent 100%);
+    mask-image: linear-gradient(to top, #000 0%, transparent 100%);
+}
+
+/* Shape 38: Isometric Cube (solid top + left faces, hatched right face) */
+.bg-shape-38 {
+    width: 150px;
+    height: 173px;
+    top: 20px;
+    right: 20px;
+    background-color: transparent;
+    background-image: conic-gradient(
+        from 0deg at 50% 50%,
+        var(--card-hover-color) 0, var(--card-hover-color) 60deg,
+        transparent 60deg, transparent 180deg,
+        var(--card-hover-color) 180deg, var(--card-hover-color) 360deg
+    );
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+
+.bg-shape-38::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: repeating-linear-gradient(0deg, var(--card-hover-color) 0, var(--card-hover-color) 6px, transparent 6px, transparent 12px);
+    clip-path: polygon(50% 50%, 100% 25%, 100% 75%, 50% 100%);
+}
+
+/* Shape 39: Orbital Atom (three tilted orbits around a nucleus) */
+.bg-shape-39 {
+    width: 220px;
+    height: 90px;
+    top: 18%;
+    right: -40px;
+    border: 8px solid var(--card-hover-color);
+    border-radius: 50%;
+    background-color: transparent;
+    background-image: radial-gradient(circle, var(--card-hover-color) 12px, transparent 13px);
+    transform: rotate(-25deg);
+}
+
+.bg-shape-39::before,
+.bg-shape-39::after {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    border: 8px solid var(--card-hover-color);
+    border-radius: 50%;
+}
+
+.bg-shape-39::before { transform: rotate(60deg); }
+.bg-shape-39::after  { transform: rotate(120deg); }
+
+/* Shape 40: Aperture Dial (hollow ring of alternating wedges) */
+.bg-shape-40 {
+    width: 190px;
+    height: 190px;
+    bottom: -30px;
+    right: -30px;
+    border-radius: 50%;
+    background-color: transparent;
+    background-image: repeating-conic-gradient(var(--card-hover-color) 0, var(--card-hover-color) 15deg, transparent 15deg, transparent 30deg);
+    -webkit-mask-image: radial-gradient(circle closest-side, transparent 30%, #000 31%);
+    mask-image: radial-gradient(circle closest-side, transparent 30%, #000 31%);
 }
 
 /* --------------------------------------

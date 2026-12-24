@@ -185,7 +185,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/bhajagovindam-en.txt`,
         hoverColor: "var(--bauhaus-cyan)",
         cardShape: "flute-feather",
-        bgSvg: `${SVG_PATH}/krishna-line-bg.svg`,
+        bgSvg: `${SVG_PATH}/krishna-basuri-bg.svg`,
         iconSvg: `${SVG_PATH}/narayan-tilak-icon.svg`,
         tags: ["Vishnu", "Stotram", "Thursday"]
     },

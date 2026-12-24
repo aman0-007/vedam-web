@@ -57,8 +57,9 @@
 @media (max-width: 1100px) {
     .reader-bg-1 {
         background-repeat: repeat-x, no-repeat, no-repeat;
-        background-size: 66px 110px, 0 0, 200vw 200vw;
-        background-position: center bottom, 0 0, 50% calc(290px - 100vw);
+        --sun: min(200vw, 1500px);
+        background-size: 66px 110px, 0 0, var(--sun) var(--sun);
+        background-position: center bottom, 0 0, 50% calc(290px - var(--sun) / 2);
     }
 
     .reader-bg-2 {

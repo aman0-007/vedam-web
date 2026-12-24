@@ -1,7 +1,7 @@
 // sw.js
 
 // Bump this on every release. Texts, code and styles are downloaded again.
-const CACHE_NAME = 'vedam-v24';
+const CACHE_NAME = 'vedam-v25';
 
 // Artwork is ~8 MB, so it is kept between releases. Bump this ONLY when an image changes.
 const ART_CACHE = 'vedam-art-v2';
@@ -214,7 +214,7 @@ const ART_TO_CACHE = [
     './assets/svgs/ganesh-icon.svg',
     './assets/svgs/kalash-bg.svg',
     './assets/svgs/kalash-leaves-bg.svg',
-    './assets/svgs/krishna-line-bg.svg',
+    './assets/svgs/krishna-basuri-bg.svg',
     './assets/svgs/line-lotus-bg.svg',
     './assets/svgs/lotus-bg.svg',
     './assets/svgs/namaste-bg.svg',

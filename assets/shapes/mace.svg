@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Hanuman's mace before the mountain he carried -->
+  <path d="M0 192 L44 104 L66 134 L104 74 L144 132 L160 112 L200 192 Z" opacity=".4"/>
+  <g transform="rotate(38 100 100)"><path d="M100 -22 L108 -6 H92 Z M88 -4 H112 V4 H88 Z"/>
+  <path d="M100 6 Q148 10 146 50 Q144 88 112 94 H88 Q56 88 54 50 Q52 10 100 6 Z M96 16 Q84 50 94 86 H106 Q116 50 104 16 Z M80 20 Q62 48 78 84 L84 86 Q72 50 88 18 Z M120 20 Q138 48 122 84 L116 86 Q128 50 112 18 Z" fill-rule="evenodd"/>
+  <path d="M80 98 H120 V107 H80 Z M93 111 H107 V190 H93 Z M84 194 H116 V203 H84 Z"/></g>
+</svg>

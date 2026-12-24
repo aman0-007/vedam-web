@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Ganesha's modak on its plate, with two more beside it -->
+  <path d="M100 8 Q106 40 140 66 Q172 92 160 128 Q150 150 100 150 Q50 150 40 128 Q28 92 60 66 Q94 40 100 8 Z M97 50 Q86 96 95 140 H105 Q114 96 103 50 Z M80 66 Q56 100 72 138 L80 140 Q68 102 88 60 Z M120 66 Q144 100 128 138 L120 140 Q132 102 112 60 Z" fill-rule="evenodd"/>
+  <path d="M10 156 H190 Q180 180 140 182 H60 Q20 180 10 156 Z"/><path d="M62 188 H138 V196 H62 Z" opacity=".7"/>
+  <path d="M20 104 Q22 118 32 126 Q42 150 20 150 Q-2 150 8 126 Q18 118 20 104 Z" opacity=".65"/><g transform="matrix(-1 0 0 1 200 0)"><path d="M20 104 Q22 118 32 126 Q42 150 20 150 Q-2 150 8 126 Q18 118 20 104 Z" opacity=".65"/></g>
+</svg>

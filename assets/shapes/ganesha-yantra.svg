@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Ganesha's yantra: triangle, six-pointed star and eight petals -->
+  <g opacity=".65">
+  <g transform="rotate(0 100 100)"><path d="M100 2 Q122 18 114 36 H86 Q78 18 100 2 Z"/></g>
+  <g transform="rotate(45 100 100)"><path d="M100 2 Q122 18 114 36 H86 Q78 18 100 2 Z"/></g>
+  <g transform="rotate(90 100 100)"><path d="M100 2 Q122 18 114 36 H86 Q78 18 100 2 Z"/></g>
+  <g transform="rotate(135 100 100)"><path d="M100 2 Q122 18 114 36 H86 Q78 18 100 2 Z"/></g>
+  <g transform="rotate(180 100 100)"><path d="M100 2 Q122 18 114 36 H86 Q78 18 100 2 Z"/></g>
+  <g transform="rotate(225 100 100)"><path d="M100 2 Q122 18 114 36 H86 Q78 18 100 2 Z"/></g>
+  <g transform="rotate(270 100 100)"><path d="M100 2 Q122 18 114 36 H86 Q78 18 100 2 Z"/></g>
+  <g transform="rotate(315 100 100)"><path d="M100 2 Q122 18 114 36 H86 Q78 18 100 2 Z"/></g></g>
+  <circle cx="100" cy="100" r="66" fill="none" stroke="#000" stroke-width="6" opacity="1"/>
+  <g fill="none" stroke="#000" stroke-width="6"><path d="M100 42 L150 129 H50 Z"/><path d="M100 158 L150 71 H50 Z"/></g>
+  <path d="M100 126 L78 88 H122 Z M100 106 a6 6 0 1 0 -.1 0 Z" fill-rule="evenodd"/>
+</svg>

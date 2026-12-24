@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mother Earth: peaks, fields and the layers beneath, in one globe -->
+  <defs><clipPath id="c"><circle cx="100" cy="100" r="82"/></clipPath></defs><circle cx="100" cy="100" r="92" fill="none" stroke="#000" stroke-width="7" opacity="1"/>
+  <g clip-path="url(#c)"><path d="M0 106 L46 48 L70 78 L104 28 L150 88 L164 72 L200 106 Z M104 48 L92 66 L102 74 L110 66 L118 72 Z" fill-rule="evenodd"/>
+  <g fill="none" stroke="#000"><path d="M10 122 Q55 108 100 122 T190 122" stroke-width="9"/><path d="M10 142 Q55 128 100 142 T190 142" stroke-width="8" opacity=".8"/><path d="M10 161 Q55 147 100 161 T190 161" stroke-width="7" opacity=".6"/><path d="M10 178 Q55 164 100 178 T190 178" stroke-width="6" opacity=".45"/></g></g>
+</svg>

@@ -184,7 +184,9 @@ document.addEventListener('DOMContentLoaded', () => {
             if (veda.enUrl) card.dataset.enUrl = veda.enUrl;
 
             card.style.setProperty('--card-hover-color', veda.hoverColor);
-            const bgShapeClass = veda.cardShape || 'bg-shape-1';
+            // Absolute address: a relative one would be looked up from the css folder
+            const shapeUrl = new URL(`assets/shapes/${veda.cardShape}.svg`, document.baseURI).href;
+            card.style.setProperty('--card-shape', `url("${shapeUrl}")`);
             const iconHtml = veda.iconSvg ? `<img src="${veda.iconSvg}" class="card-icon" alt="" loading="lazy">` : '';
 
             const badgeHtml = (veda.hiUrl || veda.enUrl) 
@@ -195,7 +197,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const cardTitle = veda.title.replace(/(\w{6,})(ashtakam|shirsham)\b/g, '$1&shy;$2');
 
             card.innerHTML = `
-                <div class="card-bg-geometry ${bgShapeClass}"></div>
+                <div class="card-bg-geometry"></div>
                 <div class="hover-flood"></div>
                 <div class="card-top">
                     ${iconHtml}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- The three-part bilva leaf offered to Shiva -->
+  <path d="M100 104 Q58 76 66 42 Q74 14 100 0 Q126 14 134 42 Q142 76 100 104 Z M97 96 V20 H103 V96 Z" fill-rule="evenodd"/><g transform="rotate(-98 100 108)" opacity=".7"><path d="M100 104 Q58 76 66 42 Q74 14 100 0 Q126 14 134 42 Q142 76 100 104 Z M97 96 V20 H103 V96 Z" fill-rule="evenodd"/></g><g transform="rotate(98 100 108)" opacity=".7"><path d="M100 104 Q58 76 66 42 Q74 14 100 0 Q126 14 134 42 Q142 76 100 104 Z M97 96 V20 H103 V96 Z" fill-rule="evenodd"/></g>
+  <path d="M100 104 Q98 150 112 196" fill="none" stroke="#000" stroke-width="8"/><circle cx="100" cy="108" r="9" opacity="1"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Auspicious water pot with mango leaves and a coconut -->
+  <path d="M100 0 Q126 20 122 44 Q118 58 100 58 Q82 58 78 44 Q74 20 100 0 Z"/>
+  <path d="M92 66 Q66 60 54 26 Q84 34 96 60 Z" opacity=".75"/><path d="M84 70 Q48 72 24 46 Q60 40 88 62 Z" opacity=".55"/><g transform="matrix(-1 0 0 1 200 0)"><path d="M92 66 Q66 60 54 26 Q84 34 96 60 Z" opacity=".75"/><path d="M84 70 Q48 72 24 46 Q60 40 88 62 Z" opacity=".55"/></g>
+  <path d="M60 70 H140 V80 H60 Z M72 84 H128 V92 H72 Z"/>
+  <path d="M72 96 H128 Q174 108 170 146 Q164 180 128 186 H72 Q36 180 30 146 Q26 108 72 96 Z M36 132 L48 122 L60 132 L74 122 L87 132 L100 122 L113 132 L126 122 L140 132 L152 122 L164 132 V140 L152 130 L140 140 L126 130 L113 140 L100 130 L87 140 L74 130 L60 140 L48 130 L36 140 Z M42 152 H158 V157 H42 Z" fill-rule="evenodd"/>
+  <path d="M66 190 H134 V199 H66 Z" opacity=".75"/>
+</svg>

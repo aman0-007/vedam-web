@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Blue lotus opening on still water -->
+  <path d="M100 18 Q132 60 100 126 Q68 60 100 18 Z"/>
+  <path d="M88 124 Q44 92 60 36 Q86 62 90 98 Z" opacity=".8"/><path d="M78 126 Q22 116 20 62 Q56 72 76 104 Z" opacity=".6"/><path d="M70 130 Q22 138 0 102 Q36 94 66 116 Z" opacity=".85"/><g transform="matrix(-1 0 0 1 200 0)"><path d="M88 124 Q44 92 60 36 Q86 62 90 98 Z" opacity=".8"/><path d="M78 126 Q22 116 20 62 Q56 72 76 104 Z" opacity=".6"/><path d="M70 130 Q22 138 0 102 Q36 94 66 116 Z" opacity=".85"/></g>
+  <g fill="none" stroke="#000"><path d="M14 146 Q36 136 57 146 T100 146 T143 146 T186 146" stroke-width="7"/><path d="M34 164 Q50 156 67 164 T100 164 T133 164 T166 164" stroke-width="6" opacity=".7"/><path d="M58 181 Q72 174 86 181 T114 181 T142 181" stroke-width="5" opacity=".5"/></g>
+</svg>

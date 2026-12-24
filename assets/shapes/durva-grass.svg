@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- A tuft of sacred durva grass, three blades to a stem -->
+  <path d="M60 176 Q54 144 8 84 Q52 150 72 176 Z" opacity="0.6"/><path d="M128 176 Q134 144 192 84 Q160 150 140 176 Z" opacity="0.6"/><path d="M67 176 Q63 100 34 40 Q67 106 81 176 Z" opacity="0.8"/><path d="M119 176 Q123 100 166 40 Q147 106 133 176 Z" opacity="0.8"/><path d="M79 176 Q77 80 66 20 Q86 86 93 176 Z" opacity="0.6"/><path d="M107 176 Q109 80 134 20 Q128 86 121 176 Z" opacity="0.6"/><path d="M91 176 Q91 62 100 2 Q109 68 109 176 Z" opacity="1"/><path d="M40 176 H160 V184 H40 Z"/><path d="M62 190 H138" fill="none" stroke="#000" stroke-width="5" opacity=".6"/>
+</svg>

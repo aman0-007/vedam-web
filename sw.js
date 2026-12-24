@@ -1,7 +1,7 @@
 // sw.js
 
 // Bump this on every release. Texts, code and styles are downloaded again.
-const CACHE_NAME = 'vedam-v20';
+const CACHE_NAME = 'vedam-v21';
 
 // Artwork is ~8 MB, so it is kept between releases. Bump this ONLY when an image changes.
 const ART_CACHE = 'vedam-art-v2';
@@ -50,19 +50,46 @@ const ASSETS_TO_CACHE = [
     './assets/icons/apple-touch-icon.png',
 
     // Drawn card shapes
+    './assets/shapes/bilva-leaf.svg',
+    './assets/shapes/book-lamp.svg',
     './assets/shapes/bow.svg',
     './assets/shapes/buffalo-spear.svg',
     './assets/shapes/cosmic-being.svg',
     './assets/shapes/discus.svg',
+    './assets/shapes/durva-grass.svg',
+    './assets/shapes/earth.svg',
     './assets/shapes/fire-altar.svg',
     './assets/shapes/five-rings.svg',
     './assets/shapes/flower.svg',
+    './assets/shapes/flute-feather.svg',
+    './assets/shapes/folded-hands.svg',
+    './assets/shapes/ganesha-yantra.svg',
     './assets/shapes/ganesha.svg',
+    './assets/shapes/goad-noose.svg',
+    './assets/shapes/hourglass.svg',
+    './assets/shapes/infinity.svg',
+    './assets/shapes/kailash.svg',
+    './assets/shapes/kalash.svg',
+    './assets/shapes/lakshmi-star.svg',
+    './assets/shapes/lamp-tower.svg',
     './assets/shapes/linga.svg',
+    './assets/shapes/mace.svg',
+    './assets/shapes/manuscript.svg',
+    './assets/shapes/modak.svg',
+    './assets/shapes/mother-child.svg',
+    './assets/shapes/nine-planets.svg',
+    './assets/shapes/om.svg',
     './assets/shapes/ring-of-fire.svg',
     './assets/shapes/ripples.svg',
+    './assets/shapes/road.svg',
+    './assets/shapes/shield.svg',
     './assets/shapes/storm-trident.svg',
+    './assets/shapes/sun.svg',
+    './assets/shapes/sunrise.svg',
+    './assets/shapes/temple.svg',
+    './assets/shapes/three-strides.svg',
     './assets/shapes/veena.svg',
+    './assets/shapes/water-lotus.svg',
 
     // Text Files
     './assets/txts/ganapati-prarthana.txt',

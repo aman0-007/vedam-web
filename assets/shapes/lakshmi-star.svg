@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Lakshmi's eight-pointed star with a lotus and coins -->
+  <g fill="none" stroke="#000" stroke-width="7"><path d="M42 42 H158 V158 H42 Z"/><path d="M100 18 L182 100 L100 182 L18 100 Z"/></g>
+  <g opacity=".8">
+  <g transform="rotate(0 100 100)"><path d="M100 56 Q112 72 100 88 Q88 72 100 56 Z"/></g>
+  <g transform="rotate(45 100 100)"><path d="M100 56 Q112 72 100 88 Q88 72 100 56 Z"/></g>
+  <g transform="rotate(90 100 100)"><path d="M100 56 Q112 72 100 88 Q88 72 100 56 Z"/></g>
+  <g transform="rotate(135 100 100)"><path d="M100 56 Q112 72 100 88 Q88 72 100 56 Z"/></g>
+  <g transform="rotate(180 100 100)"><path d="M100 56 Q112 72 100 88 Q88 72 100 56 Z"/></g>
+  <g transform="rotate(225 100 100)"><path d="M100 56 Q112 72 100 88 Q88 72 100 56 Z"/></g>
+  <g transform="rotate(270 100 100)"><path d="M100 56 Q112 72 100 88 Q88 72 100 56 Z"/></g>
+  <g transform="rotate(315 100 100)"><path d="M100 56 Q112 72 100 88 Q88 72 100 56 Z"/></g></g><circle cx="100" cy="100" r="12" fill="none" stroke="#000" stroke-width="5" opacity="1"/><circle cx="100" cy="100" r="4" opacity="1"/>
+  
+  <g transform="rotate(0 100 100)"><circle cx="100" cy="6" r="6"/></g>
+  <g transform="rotate(90 100 100)"><circle cx="100" cy="6" r="6"/></g>
+  <g transform="rotate(180 100 100)"><circle cx="100" cy="6" r="6"/></g>
+  <g transform="rotate(270 100 100)"><circle cx="100" cy="6" r="6"/></g>
+  <g transform="rotate(45 100 100)"><circle cx="100" cy="6" r="6" opacity=".7"/></g>
+  <g transform="rotate(135 100 100)"><circle cx="100" cy="6" r="6" opacity=".7"/></g>
+  <g transform="rotate(225 100 100)"><circle cx="100" cy="6" r="6" opacity=".7"/></g>
+  <g transform="rotate(315 100 100)"><circle cx="100" cy="6" r="6" opacity=".7"/></g>
+</svg>

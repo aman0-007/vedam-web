@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Ganesha's elephant goad and noose -->
+  <path d="M62 34 H74 V178 H62 Z M68 -2 L80 32 H56 Z M74 40 Q112 34 112 70 Q112 86 98 92 Q104 58 74 60 Z M54 150 H82 V158 H54 Z M56 180 H80 V192 H56 Z"/>
+  <path d="M142 74 A40 40 0 1 1 141 74" fill="none" stroke="#000" stroke-width="9"/><path d="M142 90 A24 24 0 1 1 141 90" fill="none" stroke="#000" stroke-width="4" opacity=".65"/>
+  <path d="M142 66 Q150 40 134 22 Q126 10 138 2" fill="none" stroke="#000" stroke-width="8"/><path d="M130 62 H154 V76 H130 Z"/>
+</svg>

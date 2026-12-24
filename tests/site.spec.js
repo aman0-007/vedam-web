@@ -29,10 +29,9 @@ test('every file in the text list exists and is saved for offline use', () => {
 });
 
 test('every card has its own shape and its own colour', () => {
-    const css = read('css/card.css');
     const colours = read('css/variables.css');
     for (const text of texts) {
-        expect(css, `${text.cardShape} has no style`).toMatch(new RegExp(`\\.${text.cardShape}\\b`));
+        expect(existsSync(join(root, `assets/shapes/${text.cardShape}.svg`)), `${text.cardShape}.svg is missing`).toBe(true);
         expect(colours, `${text.hoverColor} is not defined`).toContain(`${text.hoverColor.slice(4, -1)}:`);
     }
     expect(new Set(texts.map(text => text.cardShape)).size).toBe(texts.length);

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mount Kailash under the crescent moon and the falling Ganga -->
+  <path d="M82 40 A26 26 0 1 0 122 40 A24 24 0 1 1 82 40 Z" transform="translate(-2 -14)"/>
+  <path d="M100 66 L190 188 H10 Z M100 84 L74 120 L86 128 L96 118 L104 132 L114 120 L126 120 Z" fill-rule="evenodd"/>
+  <path d="M36 112 L58 136 L22 184 H0 V160 Z M164 112 L142 136 L178 184 H200 V160 Z" opacity=".5"/>
+  <path d="M0 196 H200" fill="none" stroke="#000" stroke-width="6"/>
+</svg>

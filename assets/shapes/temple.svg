@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Temple tower with the linga in its doorway -->
+  <path d="M97 0 H103 V14 H97 Z M103 0 L124 6 L103 12 Z"/><circle cx="100" cy="20" r="8" opacity="1"/>
+  <path d="M82 30 H118 L124 48 H76 Z"/><path d="M72 53 H128 L134 72 H66 Z" opacity=".75"/><path d="M62 77 H138 L144 97 H56 Z"/><path d="M50 102 H150 V110 H50 Z" opacity=".75"/>
+  <path d="M34 115 H166 V178 H34 Z M76 178 V144 A24 24 0 0 1 124 144 V178 Z M44 126 H58 V178 H44 Z M142 126 H156 V178 H142 Z" fill-rule="evenodd"/>
+  <path d="M90 170 V150 A10 10 0 0 1 110 150 V170 Z M82 171 H118 V178 H82 Z"/><path d="M18 183 H182 V193 H18 Z"/>
+</svg>

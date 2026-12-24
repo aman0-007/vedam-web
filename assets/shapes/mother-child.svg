@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- The Mother sheltering her child -->
+  <circle cx="108" cy="38" r="24" opacity="1"/><path d="M108 4 Q74 6 72 40 Q72 62 58 74 Q84 74 88 54 Q80 26 108 14 Z" opacity=".7"/>
+  <path d="M112 66 Q176 78 172 146 Q166 196 100 196 Q36 194 30 140 Q30 122 44 112 Q48 164 100 166 Q144 164 142 126 Q138 98 104 88 Z"/>
+  <circle cx="88" cy="104" r="16" opacity="1"/><path d="M62 134 Q72 122 90 124 Q116 126 120 146 Q108 158 92 156 Q70 154 62 134 Z" opacity=".8"/>
+  <path d="M53.0 181.4 A94 94 0 0 1 55.9 17.0" fill="none" stroke="#000" stroke-width="5" opacity="0.5"/>
+</svg>

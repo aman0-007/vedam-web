@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Krishna's flute and peacock feather -->
+  <g transform="rotate(-32 100 100)"><path d="M-2 124 H202 V140 H-2 Z M52 132 m-5 0 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M96 132 m-5 0 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M116 132 m-5 0 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M136 132 m-5 0 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M156 132 m-5 0 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0" fill-rule="evenodd"/><path d="M14 118 H22 V146 H14 Z M178 118 H186 V146 H178 Z"/></g>
+  <g transform="rotate(18 100 100)"><path d="M100 196 Q96 140 100 92" fill="none" stroke="#000" stroke-width="5"/>
+  <g fill="none" stroke="#000" stroke-width="4" opacity=".6"><path d="M100 112 Q78 100 62 76"/><path d="M100 125 Q78 113 66 91"/><path d="M100 138 Q78 126 70 106"/><path d="M100 151 Q78 139 74 121"/><path d="M100 164 Q78 152 78 136"/><g transform="matrix(-1 0 0 1 200 0)"><path d="M100 112 Q78 100 62 76"/><path d="M100 125 Q78 113 66 91"/><path d="M100 138 Q78 126 70 106"/><path d="M100 151 Q78 139 74 121"/><path d="M100 164 Q78 152 78 136"/></g></g>
+  <path d="M100 -4 Q140 34 128 72 Q120 94 100 96 Q80 94 72 72 Q60 34 100 -4 Z M100 14 Q74 42 82 68 Q88 84 100 85 Q112 84 118 68 Q126 42 100 14 Z" fill-rule="evenodd"/>
+  <path d="M100 30 Q118 48 112 66 Q108 76 100 76 Q92 76 88 66 Q82 48 100 30 Z M100 50 a9 9 0 1 0 .1 0 Z" fill-rule="evenodd"/></g>
+</svg>

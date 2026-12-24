@@ -1,55 +1,5 @@
 /* css/theme.css */
 
-.theme-btn {
-    display: flex;
-    gap: 10px;
-    padding: 8px 12px;
-    border: var(--border-thick) var(--border-color);
-    background-color: transparent;
-    transition: box-shadow var(--transition-speed), transform 0.1s;
-}
-
-/* Brutalist hover effect */
-.theme-btn:hover {
-    box-shadow: var(--shadow-solid);
-    transform: translate(-2px, -2px);
-}
-
-.theme-btn:active {
-    box-shadow: none;
-    transform: translate(2px, 2px);
-}
-
-/* Base geometric shapes inside the button */
-.shape {
-    display: block;
-    width: 24px;
-    height: 24px;
-    border: var(--border-thin) var(--border-color);
-    transition: background-color var(--transition-speed);
-}
-
-.shape.circle {
-    border-radius: 50%;
-    /* The only curve allowed */
-    background-color: var(--bauhaus-red);
-}
-
-.shape.square {
-    background-color: var(--bauhaus-blue);
-}
-
-/* When dark mode is active, the shapes shift to high-contrast colors */
-body.dark-theme .shape.circle {
-    background-color: var(--bauhaus-yellow);
-}
-
-body.dark-theme .shape.square {
-    background-color: var(--bauhaus-red);
-}
-
-/* css/theme.css */
-
 .brutalist-toggle {
     display: flex;
     align-items: center;

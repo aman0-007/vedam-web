@@ -85,8 +85,6 @@
 
 .bg-black { background-color: #111111; color: #ffffff; }
 .bg-black:hover { background-color: var(--bauhaus-yellow); color: #111111; }
-.bg-blue { background-color: var(--bauhaus-blue); color: #ffffff; }
-.bg-blue:hover { background-color: var(--bauhaus-yellow); color: #111111; }
 
 .tool-info {
     display: flex;

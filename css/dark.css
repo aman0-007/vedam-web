@@ -6,11 +6,7 @@ body.dark-theme .reading-content {
     font-weight: 500;
 }
 
-/* Quieter background shapes */
-body.dark-theme .giant-shape {
-    opacity: 0.07;
-}
-
+/* Quieter reading artwork */
 body.dark-theme .reading-bg {
     opacity: 0.07;
 }

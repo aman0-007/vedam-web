@@ -1,7 +1,7 @@
 // sw.js
 
 // Bump this on every release. Texts, code and styles are downloaded again.
-const CACHE_NAME = 'vedam-v21';
+const CACHE_NAME = 'vedam-v22';
 
 // Artwork is ~8 MB, so it is kept between releases. Bump this ONLY when an image changes.
 const ART_CACHE = 'vedam-art-v2';
@@ -48,6 +48,9 @@ const ASSETS_TO_CACHE = [
     './assets/icons/icon-512.png',
     './assets/icons/icon-maskable-512.png',
     './assets/icons/apple-touch-icon.png',
+
+    // App background
+    './assets/svgs/mandala.svg',
 
     // Drawn card shapes
     './assets/shapes/bilva-leaf.svg',

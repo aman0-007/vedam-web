@@ -21,28 +21,29 @@
     transition: background-color var(--transition-speed);
 }
 
-.giant-shape {
+/* One mandala rises from the top right corner, one from the bottom left */
+.bg-mandala {
     position: absolute;
-    opacity: 0.15; /* Subtle enough to read text, bold enough to destroy the "blankness" */
-    transition: opacity var(--transition-speed);
+    aspect-ratio: 1;
+    opacity: 0.2; /* Faint, so the text stays the main focus */
 }
 
-.bg-circle {
-    width: 600px;
-    height: 600px;
-    border-radius: 50%;
-    background-color: var(--bauhaus-red);
-    top: -150px;
-    right: -150px;
+.mandala-top {
+    --outer: var(--bauhaus-red);
+    --middle: var(--bauhaus-orange);
+    --inner: var(--bauhaus-blue);
+    width: max(900px, 75vw);
+    top: max(-420px, -34vw);
+    right: max(-450px, -37vw);
 }
 
-.bg-rectangle {
-    width: 400px;
-    height: 800px;
-    background-color: var(--bauhaus-yellow);
-    bottom: -200px;
-    left: 20%;
-    transform: rotate(45deg);
+.mandala-bottom {
+    --outer: var(--bauhaus-yellow);
+    --middle: var(--bauhaus-red);
+    --inner: var(--bauhaus-orange);
+    width: max(720px, 60vw);
+    bottom: max(-380px, -30vw);
+    left: max(-360px, -28vw);
 }
 
 /* HEADER UPGRADES */

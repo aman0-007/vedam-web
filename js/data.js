@@ -107,7 +107,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/durga-suktam-en.txt`,
         hoverColor: "var(--bauhaus-crimson)", // Fierce Red
         cardShape: "bg-shape-15", // Sharp inward chevron
-        bgSvg: `${SVG_PATH}/devi-bg.svg`,
+        bgSvg: `${SVG_PATH}/devi-bg.webp`,
         tags: ["Devi", "Suktam", "Friday"]
     },
     {
@@ -158,7 +158,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/shri-sharada-stotram-en.txt`,
         hoverColor: "var(--bauhaus-mint)",
         cardShape: "bg-shape-4", // Archway (Temple of knowledge)
-        bgSvg: `${SVG_PATH}/devi-bg.svg`,
+        bgSvg: `${SVG_PATH}/devi-bg.webp`,
         tags: ["Devi", "Stotram", "Wednesday"]
     },
     {
@@ -193,7 +193,7 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/bhu-suktam.txt`,
         hoverColor: "var(--bauhaus-green)",
         cardShape: "bg-shape-19", // Checkerboard (Fields/Earth)
-        bgSvg: `${SVG_PATH}/devi-bg.svg`,
+        bgSvg: `${SVG_PATH}/devi-bg.webp`,
         tags: ["Devi", "Suktam", "Friday"]
     },
     {
@@ -242,7 +242,7 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/mahishasura-mardini-stotram.txt`,
         hoverColor: "var(--bauhaus-brick)", // Fierce fired-brick red
         cardShape: "bg-shape-10", // Heavy right-angled triangle
-        bgSvg: `${SVG_PATH}/devi-bg.svg`,
+        bgSvg: `${SVG_PATH}/devi-bg.webp`,
         tags: ["Devi", "Stotram", "Friday"]
     },
     {
@@ -255,7 +255,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/medha-suktam-en.txt`,
         hoverColor: "var(--bauhaus-yellow)",
         cardShape: "bg-shape-22", // Hollow window (opening mind)
-        bgSvg: `${SVG_PATH}/devi-bg.svg`,
+        bgSvg: `${SVG_PATH}/devi-bg.webp`,
         tags: ["Devi", "Suktam", "Wednesday"]
     },
     {
@@ -280,7 +280,7 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/nila-suktam.txt`,
         hoverColor: "var(--bauhaus-teal)",
         cardShape: "bg-shape-14", // Inverted half-circle
-        bgSvg: `${SVG_PATH}/devi-bg.svg`,
+        bgSvg: `${SVG_PATH}/devi-bg.webp`,
         tags: ["Devi", "Suktam", "Friday"]
     },
     {
@@ -371,7 +371,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/sri-suktam-en.txt`,
         hoverColor: "var(--bauhaus-peach)", // Soft lotus-gold glow
         cardShape: "bg-shape-32", // Concentric rainbow arches (rising abundance / lotus petals)
-        bgSvg: `${SVG_PATH}/devi-bg.svg`,
+        bgSvg: `${SVG_PATH}/devi-bg.webp`,
         tags: ["Devi", "Suktam", "Friday"]
     },
     {
@@ -396,7 +396,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/devi-aparadha-kshamapana-stotram-en.txt`,
         hoverColor: "var(--bauhaus-orchid)", // Compassion / Mother
         cardShape: "bg-shape-31", // Venn rings (the bond between devotee and Mother)
-        bgSvg: `${SVG_PATH}/devi-bg.svg`,
+        bgSvg: `${SVG_PATH}/devi-bg.webp`,
         tags: ["Devi", "Stotram", "Prarthana", "Friday"]
     },
     {

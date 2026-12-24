@@ -3,7 +3,7 @@
 // Bump this on every release. Texts, code and styles are downloaded again.
 const CACHE_NAME = 'vedam-v18';
 
-// Artwork is ~15 MB, so it is kept between releases. Bump this ONLY when an SVG changes.
+// Artwork is ~8 MB, so it is kept between releases. Bump this ONLY when an image changes.
 const ART_CACHE = 'vedam-art-v1';
 
 const FONT_CACHE = 'vedam-font-cache';
@@ -156,7 +156,7 @@ const ASSETS_TO_CACHE = [
 const ART_TO_CACHE = [
     './assets/svgs/adiyogi-bg.svg',
     './assets/svgs/bhairav-bg.svg',
-    './assets/svgs/devi-bg.svg',
+    './assets/svgs/devi-bg.webp',
     './assets/svgs/ganesh-bg.svg',
     './assets/svgs/ganesh-icon.svg',
     './assets/svgs/krishna-bg.svg',

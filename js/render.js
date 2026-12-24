@@ -108,7 +108,7 @@ const searchIndex = new Map(vedasData.map(veda => {
         veda.title, veda.searchTerms || '', veda.description,
         ...veda.tags, ...veda.tags.map(tag => tagSearchTerms[tag] || '')
     ].join(' '));
-    return [veda.id, { words: ` ${words}`, joined: words.replace(/ /g, ''), title: ` ${normalizeForSearch(veda.title)}` }];
+    return [veda.id, { words: ` ${words}`, joined: words.replace(/ /g, ''), title: ` ${normalizeForSearch(`${veda.title} ${veda.searchTerms || ''}`)}` }];
 }));
 
 // Every typed word must match. Short words match only the start of a word, so "ram" doesn't find "rudram".
@@ -144,7 +144,7 @@ document.addEventListener('DOMContentLoaded', () => {
             return matchesTag && matchesSearch;
         });
 
-        // Texts whose title matches come before those matched by tag or description
+        // Texts whose title or alternate name matches come before those matched by tag or description
         if (query !== '') {
             const titleMatches = (veda) => query.split(' ').every(word => searchIndex.get(veda.id).title.includes(` ${word}`));
             filteredData.sort((a, b) => titleMatches(b) - titleMatches(a));

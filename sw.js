@@ -1,10 +1,10 @@
 // sw.js
 
 // Bump this on every release. Texts, code and styles are downloaded again.
-const CACHE_NAME = 'vedam-v18';
+const CACHE_NAME = 'vedam-v19';
 
 // Artwork is ~8 MB, so it is kept between releases. Bump this ONLY when an image changes.
-const ART_CACHE = 'vedam-art-v1';
+const ART_CACHE = 'vedam-art-v2';
 
 const FONT_CACHE = 'vedam-font-cache';
 

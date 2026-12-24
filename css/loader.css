@@ -103,7 +103,7 @@
 }
 
 .text-cell span {
-  font-family: var(--font-reader);
+  font-family: var(--font-label);
   font-weight: 700;
   font-size: 0.85rem;
   letter-spacing: 2px;

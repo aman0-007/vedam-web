@@ -71,6 +71,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/mantra-pushpam-en.txt`,
         hoverColor: "var(--bauhaus-lotus)",
         cardShape: "flower",
+        bgSvg: `${SVG_PATH}/lotus-bg.svg`,
         tags: ["Generic", "Mantra", "Rudram"]
     },
     {
@@ -81,6 +82,7 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/bhagya-suktam.txt`,
         hoverColor: "var(--bauhaus-citrine)",
         cardShape: "sunrise",
+        bgSvg: `${SVG_PATH}/kalash-bg.svg`,
         tags: ["Surya", "Suktam", "Sunday"]
     },
     {
@@ -132,6 +134,7 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/navagrahasuktam.txt`,
         hoverColor: "var(--bauhaus-violet)", // Cosmos/Space
         cardShape: "nine-planets",
+        bgSvg: `${SVG_PATH}/nine-planets-bg.svg`,
         tags: ["Navagraha", "Suktam", "Saturday"]
     },
     {
@@ -169,6 +172,7 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/aditya-hridayam.txt`,
         hoverColor: "var(--bauhaus-orange)",
         cardShape: "sun",
+        bgSvg: `${SVG_PATH}/surya-bg.svg`,
         tags: ["Surya", "Stotram", "Sunday"]
     },
     {
@@ -181,7 +185,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/bhajagovindam-en.txt`,
         hoverColor: "var(--bauhaus-cyan)",
         cardShape: "flute-feather",
-        bgSvg: `${SVG_PATH}/krishna-bg.svg`,
+        bgSvg: `${SVG_PATH}/krishna-line-bg.svg`,
         iconSvg: `${SVG_PATH}/narayan-tilak-icon.svg`,
         tags: ["Vishnu", "Stotram", "Thursday"]
     },
@@ -331,7 +335,7 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/shiva-tandava-stotram.txt`,
         hoverColor: "var(--bauhaus-copper)",
         cardShape: "ring-of-fire",
-        bgSvg: `${SVG_PATH}/rudra-bg.svg`,
+        bgSvg: `${SVG_PATH}/nataraja-bg.svg`,
         iconSvg: `${SVG_PATH}/shiv-tilak-icon.svg`,
         tags: ["Shiva", "Stotram", "Monday"]
     },
@@ -384,6 +388,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/kshama-prarthana-en.txt`,
         hoverColor: "var(--bauhaus-seafoam)",
         cardShape: "folded-hands",
+        bgSvg: `${SVG_PATH}/namaste-bg.svg`,
         tags: ["Generic", "Prarthana", "Rudram"]
     },
     {
@@ -409,6 +414,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/isha-upanishad-en.txt`,
         hoverColor: "var(--bauhaus-steel)", // Blueprint / deep structure
         cardShape: "infinity",
+        bgSvg: `${SVG_PATH}/line-lotus-bg.svg`,
         tags: ["Generic", "Upanishad", "Isha"]
     },
     {
@@ -421,6 +427,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/mandukya-upanishad-en.txt`,
         hoverColor: "var(--bauhaus-periwinkle)", // Consciousness / Deep Mind
         cardShape: "om",
+        bgSvg: `${SVG_PATH}/om-bg.svg`,
         tags: ["Generic", "Upanishad", "Mandukya"]
     },
     {
@@ -503,6 +510,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/sarva-devatha-gayatri-en.txt`,
         hoverColor: "var(--bauhaus-lavender)", // Luminous, universal
         cardShape: "lamp-tower",
+        bgSvg: `${SVG_PATH}/om-lotus-bg.svg`,
         tags: ["Generic", "Mantra", "Prarthana"]
     },
     {
@@ -515,6 +523,7 @@ const vedasData = [
         enUrl: `${MEANING_PATH}/swasti-vachaka-sloka-en.txt`,
         hoverColor: "var(--bauhaus-sage)", // Calm, harmonious
         cardShape: "kalash",
+        bgSvg: `${SVG_PATH}/kalash-leaves-bg.svg`,
         tags: ["Generic", "Prarthana", "Mantra"]
     }
 ];

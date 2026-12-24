@@ -124,7 +124,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const response = await fetch(url);
             if (!response.ok) throw new Error("File not found");
-            const text = await response.text();
+            // \u00A0 and \u2060 keep । and ॥ १॥ on the same line as the word before them
+            const text = (await response.text()).replace(/(\S) +(?=[।॥])/g, '$1\u00A0').replace(/॥[ \u00A0]*(?=[०-९]+[ \u00A0]*॥)/g, '॥\u2060\u00A0');
             if (request !== latestRequest) return;
 
             // 2. Wait exactly 180ms for the fade-out, swap text, and fade back in
@@ -295,7 +296,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const btnDecrease = document.getElementById('font-decrease');
 
     function applyFontSize() {
-        contentEl.style.fontSize = `${currentFontSize}rem`;
+        contentEl.style.fontSize = `${currentFontSize * 1.08}rem`; // The Sanskrit font is drawn a little small
         if (fontIndicator) {
             fontIndicator.textContent = `${Math.round((currentFontSize / DEFAULT_FONT_SIZE) * 100)}%`;
         }

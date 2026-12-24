@@ -1,15 +1,15 @@
 // sw.js
 
 // Bump this on every release. Texts, code and styles are downloaded again.
-const CACHE_NAME = 'vedam-v23';
+const CACHE_NAME = 'vedam-v24';
 
 // Artwork is ~8 MB, so it is kept between releases. Bump this ONLY when an image changes.
 const ART_CACHE = 'vedam-art-v2';
 
-const FONT_CACHE = 'vedam-font-cache';
+const FONT_CACHE = 'vedam-font-v2';
 
 // Must be identical to the stylesheet link in index.html
-const FONT_CSS = 'https://fonts.googleapis.com/css2?family=Jost:wght@400;600;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap';
+const FONT_CSS = 'https://fonts.googleapis.com/css2?family=Jost:wght@400;600;800&family=Noto+Serif+Devanagari:wght@700&family=Tiro+Devanagari+Sanskrit&display=swap';
 
 // The app cannot work offline without these: if one fails, the install is retried later
 const ASSETS_TO_CACHE = [
@@ -212,7 +212,17 @@ const ART_TO_CACHE = [
     './assets/svgs/devi-bg.webp',
     './assets/svgs/ganesh-bg.svg',
     './assets/svgs/ganesh-icon.svg',
-    './assets/svgs/krishna-bg.svg',
+    './assets/svgs/kalash-bg.svg',
+    './assets/svgs/kalash-leaves-bg.svg',
+    './assets/svgs/krishna-line-bg.svg',
+    './assets/svgs/line-lotus-bg.svg',
+    './assets/svgs/lotus-bg.svg',
+    './assets/svgs/namaste-bg.svg',
+    './assets/svgs/nataraja-bg.svg',
+    './assets/svgs/nine-planets-bg.svg',
+    './assets/svgs/om-bg.svg',
+    './assets/svgs/om-lotus-bg.svg',
+    './assets/svgs/surya-bg.svg',
     './assets/svgs/narayan-2-bg.svg',
     './assets/svgs/narayan-bg.svg',
     './assets/svgs/narayan-tilak-icon.svg',
@@ -271,10 +281,16 @@ self.addEventListener('activate', (event) => {
         // Other apps on this domain share the same storage: only remove Vedam's own old caches
         const isOld = (name) =>
             (name.startsWith('vedam-v') && name !== CACHE_NAME) ||
-            (name.startsWith('vedam-art-') && name !== ART_CACHE);
+            (name.startsWith('vedam-art-') && name !== ART_CACHE) ||
+            (name.startsWith('vedam-font-') && name !== FONT_CACHE);
 
         const names = await caches.keys();
         await Promise.all(names.filter(isOld).map(name => caches.delete(name)));
+
+        // Pictures the app no longer uses
+        const art = await caches.open(ART_CACHE);
+        const wanted = new Set([...ART_TO_CACHE, ...ASSETS_TO_CACHE].map(url => new URL(url, self.location).href));
+        await Promise.all((await art.keys()).filter(saved => !wanted.has(saved.url)).map(saved => art.delete(saved)));
         await self.clients.claim();
     })());
 });

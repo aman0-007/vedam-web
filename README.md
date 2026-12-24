@@ -78,7 +78,7 @@ npm start          # http://localhost:4173/vedam-web/
 
 GitHub Pages publishes every push to `main`. The tests run on each push too, but they do not hold back publishing, so run `npm test` first.
 
-**On every release, raise `CACHE_NAME` in `sw.js`** (for example `vedam-v23` to `vedam-v24`). Without it, people who already use the app keep the old version.
+**On every release, raise `CACHE_NAME` in `sw.js`** (for example `vedam-v24` to `vedam-v25`). Without it, people who already use the app keep the old version.
 
 If an image changed, raise `ART_CACHE` as well. Images are kept between versions so that updates stay small.
 
@@ -127,4 +127,4 @@ Accuracy matters most in these texts. If you find a mistake, please [open an iss
 
 ## Licence
 
-© 2026 aman0-007. All rights reserved. You can read the code here, but not reuse it without permission. The traditional texts themselves are not claimed. See [LICENSE](LICENSE).
+© 2026 aman0-007. All rights reserved. You can read the code here, but not reuse it without permission. The traditional texts themselves are not claimed. Some deity artwork is from [Openclipart](https://openclipart.org) (public domain), and the fonts are Jost, Noto Serif Devanagari and Tiro Devanagari Sanskrit (SIL Open Font License). See [LICENSE](LICENSE).

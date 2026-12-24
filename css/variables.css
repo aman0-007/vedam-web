@@ -54,7 +54,8 @@
 
     /* Typography */
     --font-main: 'Jost', sans-serif;
-    --font-reader: 'Noto Serif Devanagari', serif;
+    --font-reader: 'Tiro Devanagari Sanskrit', serif; /* Lifts the svara marks clear of the matras */
+    --font-label: 'Noto Serif Devanagari', var(--font-main); /* Small bold Hindi labels */
 
     /* Structural Elements */
     --border-thick: 4px solid;

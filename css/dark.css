@@ -1,11 +1,6 @@
 /* css/dark.css */
 /* Dark mode comfort. The colours themselves live in variables.css. */
 
-/* Light text on dark looks bolder than it is, so use a lighter weight */
-body.dark-theme .reading-content {
-    font-weight: 500;
-}
-
 /* Quieter reading artwork */
 body.dark-theme .reading-bg {
     opacity: 0.16;

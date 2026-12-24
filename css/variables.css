@@ -19,6 +19,7 @@
     --bauhaus-olive: #AFB42B;
     --bauhaus-pink: #E91E63;
     --bauhaus-mint: #00BFA5;
+    --bauhaus-amber: #FFB300;
 
     /* Striking Architectural Colors */
     --bauhaus-mustard: #E1A100; /* Deep, vintage industrial yellow */
@@ -72,9 +73,15 @@
 }
 
 body.dark-theme {
-    --bg-color: #1A1A1A;     
-    --text-color: #E2E2DF; 
-    --border-color: #D1D1CD; 
-    --shadow-solid: 6px 6px 0px #000000;
-    --shadow-hover: 10px 10px 0px #000000;
+    /* Warm charcoal with soft parchment text: easier on the eyes than near-black and near-white */
+    --bg-color: #23211F;
+    --text-color: #CFC8BB;
+    --border-color: #7D766B;
+    --shadow-solid: 6px 6px 0px #151412;
+    --shadow-hover: 10px 10px 0px #151412;
+
+    /* The brightest accents, toned down so they don't glow on a dark page */
+    --bauhaus-red: #DD6B60;
+    --bauhaus-yellow: #D9B04A;
+    --bauhaus-blue: #6F95DE;
 }

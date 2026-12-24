@@ -733,7 +733,43 @@
     margin: 0;
 }
 
+.card-top .card-title-top {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+/* The title is the card's real button, so it works with a keyboard and screen readers */
+.card-open {
+    width: 100%;
+    font: inherit;
+    letter-spacing: inherit;
+    text-transform: inherit;
+    text-align: inherit;
+}
+
+.card-open:focus-visible {
+    outline: none;
+}
+
+.pdf-card:has(.card-open:focus-visible) {
+    outline: 3px solid var(--bauhaus-blue);
+    outline-offset: 3px;
+}
+
+/* White tilak needs an edge on the light card */
+body.light-theme .card-icon[src*="vishnu-tilak"] {
+    filter: drop-shadow(0 0 1px #111111);
+}
+
+/* Long single-word titles must fit on small phones */
+@media (max-width: 420px) {
+    .card-top { padding: 1.25rem 1rem; gap: 0.5rem; }
+    .card-title-top { font-size: 1.2rem; letter-spacing: 0.5px; }
+}
+
 .card-icon {
+    flex-shrink: 0;
     width:42px;
     height: 42px;
     object-fit: contain;
@@ -745,4 +781,19 @@
     font-weight: 600;
     line-height: 1.4;
     margin-top: auto;
+}
+
+/* --------------------------------------
+   NO SEARCH RESULTS
+---------------------------------------*/
+.empty-state {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+    padding: 1rem 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    overflow-wrap: anywhere;
 }

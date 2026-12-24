@@ -130,6 +130,28 @@
     }
 }
 
+/* UPDATE NOTICE (sits below the reader, so it never interrupts reading) */
+.update-bar {
+    position: fixed;
+    bottom: 1.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: calc(var(--z-header) + 50);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem 1rem;
+    font-weight: 600;
+    white-space: nowrap;
+    background-color: var(--bg-color);
+    border: var(--border-thick) var(--border-color);
+    box-shadow: var(--shadow-solid);
+}
+
+.update-bar.hidden {
+    display: none;
+}
+
 /* If the browser tries to print or save as PDF, hide the entire app and show a warning */
 @media print {
     body {

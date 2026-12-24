@@ -14,7 +14,13 @@
     transition: transform 0.3s, opacity 0.3s;
 }
 
+.modal:focus {
+    outline: none;
+}
+
 .modal.hidden {
+    visibility: hidden; /* Also keeps the hidden buttons out of keyboard reach */
+    transition: transform 0.3s, opacity 0.3s, visibility 0s 0.3s;
     opacity: 0;
     pointer-events: none;
     transform: translateY(20px);
@@ -101,7 +107,7 @@
     width: 100%;
     height: 100%;
     overflow-y: auto;
-    padding: 4rem 1rem;
+    padding: 4rem 1rem 6.5rem; /* Bottom space so the last lines clear the font controls */
     -webkit-overflow-scrolling: touch;
 }
 

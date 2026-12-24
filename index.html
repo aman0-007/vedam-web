@@ -3,23 +3,34 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- PWA Setup -->
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#F4F4F0">
     <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Vedam">
 
-    <title>Vedam Reader | Bauhaus Edition</title>
+    <title>Vedam Reader | Stotrams, Suktams &amp; Upanishads with Meaning</title>
+    <meta name="description" content="Read 40 Vedic texts in Sanskrit with Vedic accents: Sri Rudram, Suktams, Stotrams and Upanishads, many with Hindi and English meanings. Works offline.">
+
+    <!-- Link preview (WhatsApp, Facebook, X) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vedam Reader">
+    <meta property="og:description" content="Stotrams, Suktams and Upanishads in Sanskrit, many with Hindi and English meanings. Works offline.">
+    <meta property="og:url" content="https://aman0-007.github.io/vedam-web/">
+    <meta property="og:image" content="https://aman0-007.github.io/vedam-web/assets/icons/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 
     <!-- Geometric Font for Bauhaus Aesthetic -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600;800&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Keep this URL identical to FONT_CSS in sw.js, or fonts won't work offline -->
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- CSS Modules -->
     <link rel="stylesheet" href="css/variables.css">
@@ -33,10 +44,21 @@
     <link rel="stylesheet" href="css/search.css">
     <link rel="stylesheet" href="css/meanings.css">
     <link rel="stylesheet" href="css/loader.css">
+    <link rel="stylesheet" href="css/dark.css">
+    <link rel="stylesheet" href="css/desktop.css">
 
 </head>
 
 <body class="light-theme">
+    <!-- Sets the theme before first paint, so dark mode doesn't flash white -->
+    <script>
+        (function () {
+            var saved = localStorage.getItem('theme');
+            if (saved === 'dark' || (!saved && matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.body.className = 'dark-theme';
+            }
+        })();
+    </script>
 
     <!-- THE CANVAS: Giant background geometry -->
     <div class="bauhaus-canvas" aria-hidden="true">
@@ -72,7 +94,7 @@
                         <line x1="21" y1="21" x2="15" y2="15"></line>
                     </svg>
                 </button>
-                <input type="text" id="search-input" class="bauhaus-search" placeholder=" " autocomplete="off">
+                <input type="text" id="search-input" class="bauhaus-search" placeholder=" " autocomplete="off" aria-label="Search texts">
             </div>
         </div>
 
@@ -118,7 +140,7 @@
         </div>
     </div>
 
-    <div id="text-modal" class="modal hidden">
+    <div id="text-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="text-title" tabindex="-1">
         
         <!-- MODULAR BACKGROUND: Controlled by CSS classes -->
         <div id="reader-bg" class="reading-bg bauhaus-bg-1" aria-hidden="true"></div>
@@ -152,7 +174,13 @@
         </div>
     </div>
 
-    <!-- JS Modules remain the same -->
+    <!-- Shown by js/pwa.js when a new version is ready (hidden behind the reader while reading) -->
+    <div id="update-bar" class="update-bar hidden" role="status">
+        <span>New version ready</span>
+        <button id="update-btn" class="filter-btn">Update now</button>
+    </div>
+
+    <!-- JS Modules -->
     <script src="js/data.js" defer></script>
     <script src="js/theme.js" defer></script>
     <script src="js/loader.js" defer></script>
@@ -160,15 +188,7 @@
     <script src="js/text-engine.js" defer></script>
     <script src="js/search.js" defer></script>
     <script src="js/protect.js" defer></script>
-    <script>
-        if ('serviceWorker' in navigator) {
-            window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js')
-                    .then(reg => console.log('Service Worker Registered!', reg.scope))
-                    .catch(err => console.error('Service Worker Registration Failed!', err));
-            });
-        }
-    </script>
+    <script src="js/pwa.js" defer></script>
 </body>
 
 </html>

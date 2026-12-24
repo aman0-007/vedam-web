@@ -11,6 +11,7 @@
 }
 
 html {
+    touch-action: manipulation; /* No accidental double-tap zoom; pinch zoom still works */
     font-size: 16px;
     scroll-behavior: smooth;
 }
@@ -70,6 +71,12 @@ h6 {
     line-height: 1.1;
     text-transform: uppercase;
     /* Bauhaus loves uppercase structure */
+}
+
+/* Visible only when moving around with a keyboard */
+:focus-visible {
+    outline: 3px solid var(--bauhaus-blue);
+    outline-offset: 3px;
 }
 
 a {

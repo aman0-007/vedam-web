@@ -1,7 +1,17 @@
 // sw.js
 
-const CACHE_NAME = 'vedam-v17';
+// Bump this on every release. Texts, code and styles are downloaded again.
+const CACHE_NAME = 'vedam-v18';
 
+// Artwork is ~15 MB, so it is kept between releases. Bump this ONLY when an SVG changes.
+const ART_CACHE = 'vedam-art-v1';
+
+const FONT_CACHE = 'vedam-font-cache';
+
+// Must be identical to the stylesheet link in index.html
+const FONT_CSS = 'https://fonts.googleapis.com/css2?family=Jost:wght@400;600;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap';
+
+// The app cannot work offline without these: if one fails, the install is retried later
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
@@ -19,6 +29,8 @@ const ASSETS_TO_CACHE = [
     './css/search.css',
     './css/meanings.css',
     './css/loader.css',
+    './css/dark.css',
+    './css/desktop.css',
 
     // JavaScript
     './js/data.js',
@@ -28,29 +40,14 @@ const ASSETS_TO_CACHE = [
     './js/protect.js',
     './js/search.js',
     './js/loader.js',
+    './js/pwa.js',
 
     // Brand Assets
     './assets/favicon.svg',
-
-    // Background & Icon SVGs
-    './assets/svgs/adiyogi-bg.svg',
-    './assets/svgs/bhairav-bg.svg',
-    './assets/svgs/devi-bg.svg',
-    './assets/svgs/ganesh-bg.svg',
-    './assets/svgs/ganesh-icon.svg',
-    './assets/svgs/krishna-bg.svg',
-    './assets/svgs/narayan-2-bg.svg',
-    './assets/svgs/narayan-bg.svg',
-    './assets/svgs/narayan-tilak-icon.svg',
-    './assets/svgs/rudra-bg.svg',
-    './assets/svgs/shiv-bg.svg',
-    './assets/svgs/shiv-tilak-icon.svg',
-    './assets/svgs/shiva-bg.svg',
-    './assets/svgs/trishool-bg.svg',
-    './assets/svgs/vishnu-bg.svg',
-    './assets/svgs/vishnu-tilak-icon.svg',
-    './assets/svgs/ram-darbar-bg.svg',
-    './assets/svgs/hanuman-gada-icon.svg',
+    './assets/icons/icon-192.png',
+    './assets/icons/icon-512.png',
+    './assets/icons/icon-maskable-512.png',
+    './assets/icons/apple-touch-icon.png',
 
     // Text Files
     './assets/txts/ganapati-prarthana.txt',
@@ -155,59 +152,126 @@ const ASSETS_TO_CACHE = [
     './assets/meanings/swasti-vachaka-sloka-en.txt'
 ];
 
+// Nice to have offline: one failed image must not block the install
+const ART_TO_CACHE = [
+    './assets/svgs/adiyogi-bg.svg',
+    './assets/svgs/bhairav-bg.svg',
+    './assets/svgs/devi-bg.svg',
+    './assets/svgs/ganesh-bg.svg',
+    './assets/svgs/ganesh-icon.svg',
+    './assets/svgs/krishna-bg.svg',
+    './assets/svgs/narayan-2-bg.svg',
+    './assets/svgs/narayan-bg.svg',
+    './assets/svgs/narayan-tilak-icon.svg',
+    './assets/svgs/rudra-bg.svg',
+    './assets/svgs/shiv-bg.svg',
+    './assets/svgs/shiv-tilak-icon.svg',
+    './assets/svgs/shiva-bg.svg',
+    './assets/svgs/trishool-bg.svg',
+    './assets/svgs/vishnu-bg.svg',
+    './assets/svgs/vishnu-tilak-icon.svg',
+    './assets/svgs/ram-darbar-bg.svg',
+    './assets/svgs/hanuman-gada-icon.svg'
+];
+
+// 'reload' skips the browser's HTTP cache, so a new release never stores old files
+const fresh = (url) => new Request(url, { cache: 'reload' });
+
+const cacheArt = async () => {
+    const cache = await caches.open(ART_CACHE);
+    await Promise.allSettled(ART_TO_CACHE.map(async (url) => {
+        if (!(await cache.match(url))) await cache.add(fresh(url));
+    }));
+};
+
+const cacheFonts = async () => {
+    try {
+        const cache = await caches.open(FONT_CACHE);
+        if (await cache.match(FONT_CSS, { ignoreVary: true })) return;
+
+        const response = await fetch(FONT_CSS);
+        if (!response.ok) return;
+        const css = await response.clone().text();
+        const fontUrls = [...new Set(css.match(/https:\/\/fonts\.gstatic\.com\/[^)'"]+/g) || [])];
+        await Promise.all(fontUrls.map(url => cache.add(url)));
+        await cache.put(FONT_CSS, response);
+    } catch (error) {
+        // Offline or blocked: fonts are cached on first use instead
+    }
+};
+
 self.addEventListener('install', (event) => {
-    event.waitUntil(
-        caches.open(CACHE_NAME).then((cache) => {
-            console.log('Caching offline assets...');
-            return cache.addAll(ASSETS_TO_CACHE);
-        })
-    );
-    self.skipWaiting();
+    event.waitUntil((async () => {
+        const cache = await caches.open(CACHE_NAME);
+        await cache.addAll(ASSETS_TO_CACHE.map(fresh));
+        await Promise.all([cacheArt(), cacheFonts()]);
+    })());
+});
+
+// Sent by js/pwa.js when the reader taps "Update now"
+self.addEventListener('message', (event) => {
+    if (event.data === 'SKIP_WAITING') self.skipWaiting();
 });
 
 self.addEventListener('activate', (event) => {
-    event.waitUntil(
-        caches.keys().then((cacheNames) => {
-            return Promise.all(
-                cacheNames.map((cacheName) => {
-                    if (cacheName !== CACHE_NAME) {
-                        console.log('Clearing old cache:', cacheName);
-                        return caches.delete(cacheName);
-                    }
-                })
-            );
-        })
-    );
-    self.clients.claim();
+    event.waitUntil((async () => {
+        // Other apps on this domain share the same storage: only remove Vedam's own old caches
+        const isOld = (name) =>
+            (name.startsWith('vedam-v') && name !== CACHE_NAME) ||
+            (name.startsWith('vedam-art-') && name !== ART_CACHE);
+
+        const names = await caches.keys();
+        await Promise.all(names.filter(isOld).map(name => caches.delete(name)));
+        await self.clients.claim();
+    })());
 });
 
+const fontResponse = async (request) => {
+    const cache = await caches.open(FONT_CACHE);
+    const cached = await cache.match(request, { ignoreVary: true });
+    if (cached) return cached;
+
+    try {
+        const response = await fetch(request);
+        // Stylesheets loaded by <link> come back as "opaque", which is still usable
+        if (response.ok || response.type === 'opaque') cache.put(request, response.clone());
+        return response;
+    } catch (error) {
+        return new Response('', { status: 404, statusText: 'Font offline' });
+    }
+};
+
+const localResponse = async (request) => {
+    const cache = await caches.open(CACHE_NAME);
+    const isPage = request.mode === 'navigate';
+
+    // Links such as "?utm_source=..." still open the saved page
+    const cached = await cache.match(request, { ignoreSearch: isPage });
+    if (cached) return cached;
+
+    const isArt = new URL(request.url).pathname.includes('/assets/svgs/');
+    const artCache = isArt ? await caches.open(ART_CACHE) : null;
+    const cachedArt = artCache && await artCache.match(request);
+    if (cachedArt) return cachedArt;
+
+    try {
+        const response = await fetch(request);
+        if (artCache && response.ok) artCache.put(request, response.clone());
+        return response;
+    } catch (error) {
+        const home = isPage && await cache.match('./index.html');
+        if (home) return home;
+        throw error;
+    }
+};
+
 self.addEventListener('fetch', (event) => {
+    if (event.request.method !== 'GET') return;
     const url = new URL(event.request.url);
 
-    // Automatically cache Google Fonts dynamically so offline text doesn't break
     if (url.origin === 'https://fonts.googleapis.com' || url.origin === 'https://fonts.gstatic.com') {
-        event.respondWith(
-            caches.open('vedam-font-cache').then((cache) => {
-                return cache.match(event.request).then((cachedResponse) => {
-                    if (cachedResponse) {
-                        return cachedResponse;
-                    }
-                    return fetch(event.request).then((networkResponse) => {
-                        cache.put(event.request, networkResponse.clone());
-                        return networkResponse;
-                    }).catch(() => {
-                        return new Response('', { status: 404, statusText: 'Font offline' });
-                    });
-                });
-            })
-        );
-        return;
+        event.respondWith(fontResponse(event.request));
+    } else if (url.origin === self.location.origin) {
+        event.respondWith(localResponse(event.request));
     }
-
-    // Standard cache-first strategy for local project assets
-    event.respondWith(
-        caches.match(event.request).then((response) => {
-            return response || fetch(event.request);
-        })
-    );
 });

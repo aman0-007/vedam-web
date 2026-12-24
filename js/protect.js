@@ -70,39 +70,4 @@ document.addEventListener('DOMContentLoaded', () => {
             // document.body.innerHTML = "Security Violation"; 
         }
     }, 1000);
-
-    // 6. Disable Pinch-to-Zoom (Multi-touch)
-    document.addEventListener('touchmove', (e) => {
-        if (e.touches.length > 1) {
-            e.preventDefault(); // Blocks two-finger scrolling and zooming
-        }
-    }, { passive: false }); // { passive: false } is required for preventDefault to work on touch events
-
-    // 7. Disable Double-Tap-to-Zoom (Specifically for iOS)
-    let lastTouchEnd = 0;
-    document.addEventListener('touchend', (e) => {
-        const now = (new Date()).getTime();
-        if (now - lastTouchEnd <= 300) {
-            e.preventDefault(); // Blocks double taps
-        }
-        lastTouchEnd = now;
-    }, { passive: false });
-
-    // 8. PWA Auto-Update Mechanism
-    if ('serviceWorker' in navigator) {
-        
-        // Register the service worker (if you haven't already done this somewhere else)
-        navigator.serviceWorker.register('./sw.js').then((registration) => {
-            console.log('Service Worker Registered');
-        });
-
-        // This listens for when the Service Worker takes over (activates)
-        let refreshing = false;
-        navigator.serviceWorker.addEventListener('controllerchange', () => {
-            if (!refreshing) {
-                refreshing = true;
-                window.location.reload(); // Now it can safely reload the screen!
-            }
-        });
-    }
 });

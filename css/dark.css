@@ -1,0 +1,80 @@
+/* css/dark.css */
+/* Dark mode comfort. The colours themselves live in variables.css. */
+
+/* Light text on dark looks bolder than it is, so use a lighter weight */
+body.dark-theme .reading-content {
+    font-weight: 500;
+}
+
+/* Quieter background shapes */
+body.dark-theme .giant-shape {
+    opacity: 0.07;
+}
+
+body.dark-theme .reading-bg {
+    opacity: 0.07;
+}
+
+body.dark-theme .structural-line-vertical {
+    opacity: 0.6;
+}
+
+/* Offset shadows act as depth here, not as a second bright outline */
+body.dark-theme .filter-btn,
+body.dark-theme .search-container,
+body.dark-theme .toggle-track,
+body.dark-theme .meaning-badge,
+body.dark-theme .lang-track {
+    box-shadow: 3px 3px 0 #151412;
+}
+
+body.dark-theme .text-column {
+    box-shadow: 10px 10px 0 #151412;
+}
+
+/* The selected filter needs to stand out from the softer borders */
+body.dark-theme .filter-btn.active {
+    background-color: var(--text-color);
+    border-color: var(--text-color);
+    color: var(--bg-color);
+    box-shadow: none;
+}
+
+/* Dark text on the lighter accent colours */
+body.dark-theme .meaning-badge:hover,
+body.dark-theme .lang-switch-toggle:not(.en-active) .lang-hi {
+    color: #111111;
+}
+
+body.dark-theme .formatted-meaning h2 {
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+/* Font controls: no white block over the text */
+body.dark-theme .bauhaus-toolbar {
+    border-color: var(--border-color);
+}
+
+body.dark-theme .bauhaus-toolbar:not(:hover):not(.active) {
+    opacity: 0.45;
+}
+
+body.dark-theme .tool-info {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* Black line art is invisible on a dark page: flip black to light, keep the hues */
+body.dark-theme .pdf-card:not(:hover) .card-icon[src*="ganesh-icon"],
+body.dark-theme .pdf-card:not(:hover) .card-icon[src*="shiv-tilak-icon"] {
+    filter: invert(0.85) hue-rotate(180deg);
+}
+
+body.dark-theme .paper-watermark[style*="adiyogi"],
+body.dark-theme .paper-watermark[style*="bhairav"] {
+    filter: invert(0.85);
+}
+
+body.dark-theme .paper-watermark {
+    opacity: 0.14;
+}

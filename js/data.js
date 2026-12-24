@@ -8,6 +8,7 @@ const vedasData = [
     {
         id: "01",
         title: "Ganapati Prarthana",
+        searchTerms: "गणपति प्रार्थना ganpati prayer",
         description: "Initial prayers dedicated to Lord Ganesha.",
         txtUrl: `${TXT_PATH}/ganapati-prarthana.txt`,
         hiUrl: `${MEANING_PATH}/ganapati-prarthana-hi.txt`,
@@ -21,6 +22,7 @@ const vedasData = [
     {
         id: "02",
         title: "Sri Rudram Namakam",
+        searchTerms: "श्री रुद्रम् नमकम् रुद्रप्रश्न shri rudra namak",
         description: "Salutations to Rudra, the roaring storm.",
         txtUrl: `${TXT_PATH}/sri-rudram-namakam.txt`,
         hiUrl: `${MEANING_PATH}/sri-rudram-namakam-hi.txt`,
@@ -34,6 +36,7 @@ const vedasData = [
     {
         id: "03",
         title: "Sri Rudram Chamakam",
+        searchTerms: "श्री रुद्रम् चमकम् रुद्रप्रश्न shri rudra chamak",
         description: "Fulfillment of desires through Rudra.",
         txtUrl: `${TXT_PATH}/sri-rudram-chamakam.txt`,
         hiUrl: `${MEANING_PATH}/sri-rudram-chamakam-hi.txt`,
@@ -47,6 +50,7 @@ const vedasData = [
     {
         id: "04",
         title: "Shivopasana Mantra",
+        searchTerms: "शिवोपासन मन्त्र shiv upasana mantra",
         description: "Mantras for the worship of Shiva.",
         txtUrl: `${TXT_PATH}/shivopasana-mantra.txt`,
         hiUrl: `${MEANING_PATH}/shivopasana-mantra-hi.txt`,
@@ -60,6 +64,7 @@ const vedasData = [
     {
         id: "05",
         title: "Mantra Pushpam",
+        searchTerms: "मन्त्रपुष्पम् मंत्र पुष्पांजलि mantra pushpanjali",
         description: "The flower of Vedic chants.",
         txtUrl: `${TXT_PATH}/mantra-pushpam.txt`,
         hiUrl: `${MEANING_PATH}/mantra-pushpam-hi.txt`,
@@ -71,6 +76,7 @@ const vedasData = [
     {
         id: "06",
         title: "Bhagya Suktam",
+        searchTerms: "भाग्यसूक्तम् भाग्य सूक्त प्रातः सूक्त pratah suktam bhagyam luck",
         description: "Hymn for luck, wealth, and prosperity.",
         txtUrl: `${TXT_PATH}/bhagya-suktam.txt`,
         hoverColor: "var(--bauhaus-mustard)", // Golden wealth
@@ -80,6 +86,7 @@ const vedasData = [
     {
         id: "07",
         title: "Ganapati Atharvashirsham",
+        searchTerms: "गणपति अथर्वशीर्ष गणपत्यथर्वशीर्षम् ganpati atharvashirsha upanishad",
         description: "Upanishad dedicated to Ganesha.",
         txtUrl: `${TXT_PATH}/ganapati-atharvashirsham.txt`,
         hiUrl: `${MEANING_PATH}/ganapati-atharvashirsham-hi.txt`,
@@ -93,6 +100,7 @@ const vedasData = [
     {
         id: "08",
         title: "Durga Suktam",
+        searchTerms: "दुर्गा सूक्तम् दुर्गासूक्त durga sukta",
         description: "Hymn to the protective Mother Goddess.",
         txtUrl: `${TXT_PATH}/durga-suktam.txt`,
         hiUrl: `${MEANING_PATH}/durga-suktam-hi.txt`,
@@ -105,6 +113,7 @@ const vedasData = [
     {
         id: "09",
         title: "Durva Suktam",
+        searchTerms: "दूर्वा सूक्तम् durva sukta doorva",
         description: "Chant highlighting the sacred Durva grass.",
         txtUrl: `${TXT_PATH}/durva-suktam.txt`,
         hiUrl: `${MEANING_PATH}/durva-suktam-hi.txt`,
@@ -118,6 +127,7 @@ const vedasData = [
     {
         id: "10",
         title: "Navagraha Suktam",
+        searchTerms: "नवग्रह सूक्तम् navagraha nav graha planets",
         description: "Hymn to the nine planetary deities.",
         txtUrl: `${TXT_PATH}/navagrahasuktam.txt`,
         hoverColor: "var(--bauhaus-violet)", // Cosmos/Space
@@ -127,6 +137,7 @@ const vedasData = [
     {
         id: "11",
         title: "Shri Rama Stotram",
+        searchTerms: "श्री राम स्तोत्रम् shri ram stotra",
         description: "Prayers dedicated to Lord Rama.",
         txtUrl: `${TXT_PATH}/shri-rama-stotram.txt`,
         hiUrl: `${MEANING_PATH}/shri-rama-stotram-hi.txt`,
@@ -140,6 +151,7 @@ const vedasData = [
     {
         id: "12",
         title: "Shri Sharada Stotram",
+        searchTerms: "श्री शारदा स्तोत्रम् सरस्वती स्तुति saraswati stuti sharda",
         description: "Hymn to the Goddess of Knowledge.",
         txtUrl: `${TXT_PATH}/shri-sharada-stotram.txt`,
         hiUrl: `${MEANING_PATH}/shri-sharada-stotram-hi.txt`,
@@ -152,6 +164,7 @@ const vedasData = [
     {
         id: "13",
         title: "Aditya Hridayam",
+        searchTerms: "आदित्य हृदयम् सूर्य aditya hridaya hrudayam sun",
         description: "Powerful hymn dedicated to the Sun God, Aditya.",
         txtUrl: `${TXT_PATH}/aditya-hridayam.txt`,
         hoverColor: "var(--bauhaus-orange)",
@@ -161,6 +174,7 @@ const vedasData = [
     {
         id: "14",
         title: "Bhaja Govindam",
+        searchTerms: "भज गोविन्दम् मोहमुद्गर कृष्ण krishna govinda moha mudgara bhajgovindam",
         description: "Adi Shankaracharya's famous composition on devotion.",
         txtUrl: `${TXT_PATH}/bhajagovindam.txt`,
         hiUrl: `${MEANING_PATH}/bhajagovindam-hi.txt`,
@@ -174,6 +188,7 @@ const vedasData = [
     {
         id: "15",
         title: "Bhu Suktam",
+        searchTerms: "भू सूक्तम् भूमि सूक्त पृथ्वी bhoomi prithvi earth",
         description: "Vedic hymn revering Mother Earth (Bhumi).",
         txtUrl: `${TXT_PATH}/bhu-suktam.txt`,
         hoverColor: "var(--bauhaus-green)",
@@ -184,6 +199,7 @@ const vedasData = [
     {
         id: "16",
         title: "Bilvashtakam",
+        searchTerms: "बिल्वाष्टकम् बिल्व बेलपत्र bilva ashtakam belpatra",
         description: "Eight verses glorifying the offering of Bilva leaves.",
         txtUrl: `${TXT_PATH}/bilvashtakam.txt`,
         hoverColor: "var(--bauhaus-lime)",
@@ -195,6 +211,7 @@ const vedasData = [
     {
         id: "17",
         title: "Kalabhairavashtakam",
+        searchTerms: "कालभैरवाष्टकम् काल भैरव kaal bhairav ashtakam",
         description: "Dynamic hymn dedicated to Lord Kalabhairava of Kashi.",
         txtUrl: `${TXT_PATH}/kalabhairavashtakam.txt`,
         hoverColor: "var(--bauhaus-magenta)",
@@ -206,6 +223,7 @@ const vedasData = [
     {
         id: "18",
         title: "Lingashtakam",
+        searchTerms: "लिङ्गाष्टकम् लिंग linga ashtakam lingam",
         description: "Eight verses in praise of the sacred Shiva Lingam.",
         txtUrl: `${TXT_PATH}/lingashtakam.txt`,
         hiUrl: `${MEANING_PATH}/lingashtakam-hi.txt`,
@@ -219,6 +237,7 @@ const vedasData = [
     {
         id: "19",
         title: "Mahishasura Mardini Stotram",
+        searchTerms: "महिषासुर मर्दिनी स्तोत्रम् aigiri nandini अयि गिरिनन्दिनि durga",
         description: "Hymn praising Goddess Durga, slayer of Mahishasura.",
         txtUrl: `${TXT_PATH}/mahishasura-mardini-stotram.txt`,
         hoverColor: "var(--bauhaus-brick)", // Fierce fired-brick red
@@ -229,6 +248,7 @@ const vedasData = [
     {
         id: "20",
         title: "Medha Suktam",
+        searchTerms: "मेधा सूक्तम् सरस्वती saraswati medha sukta",
         description: "Vedic prayer for intellect, memory, and divine wisdom.",
         txtUrl: `${TXT_PATH}/medha-suktam.txt`,
         hiUrl: `${MEANING_PATH}/medha-suktam-hi.txt`,
@@ -241,6 +261,7 @@ const vedasData = [
     {
         id: "21",
         title: "Narayana Suktam",
+        searchTerms: "नारायण सूक्तम् narayan sukta",
         description: "Hymn dedicated to Lord Narayana, the supreme cosmic being.",
         txtUrl: `${TXT_PATH}/narayana-suktam.txt`,
         hiUrl: `${MEANING_PATH}/narayana-suktam-hi.txt`,
@@ -254,6 +275,7 @@ const vedasData = [
     {
         id: "22",
         title: "Nila Suktam",
+        searchTerms: "नीला सूक्तम् नीळा neela sukta",
         description: "Hymn honoring Goddess Nila, consort of Lord Vishnu.",
         txtUrl: `${TXT_PATH}/nila-suktam.txt`,
         hoverColor: "var(--bauhaus-teal)",
@@ -264,6 +286,7 @@ const vedasData = [
     {
         id: "23",
         title: "Purusha Suktam",
+        searchTerms: "पुरुष सूक्तम् purush sukta",
         description: "Profound Vedic hymn describing the cosmic being.",
         txtUrl: `${TXT_PATH}/purusha-suktam.txt`,
         hoverColor: "var(--bauhaus-slate)",
@@ -275,6 +298,7 @@ const vedasData = [
     {
         id: "24",
         title: "Shiva Margabandhu Stotram",
+        searchTerms: "शिव मार्गबन्धु स्तोत्रम् marga bandhu travel",
         description: "Prayer to Lord Shiva for protection during journeys.",
         txtUrl: `${TXT_PATH}/shiva-margabandhu-stotram.txt`,
         hiUrl: `${MEANING_PATH}/shiva-margabandhu-stotram-hi.txt`,
@@ -288,6 +312,7 @@ const vedasData = [
     {
         id: "25",
         title: "Shiva Panchakshara Stotram",
+        searchTerms: "शिव पञ्चाक्षर स्तोत्रम् पंचाक्षर panchakshar om namah shivaya nagendra haraya",
         description: "Verses glorifying the five-syllable mantra 'Om Namah Shivaya'.",
         txtUrl: `${TXT_PATH}/shiva-panchakshara-stotram.txt`,
         hiUrl: `${MEANING_PATH}/shiva-panchakshara-stotram-hi.txt`,
@@ -301,6 +326,7 @@ const vedasData = [
     {
         id: "26",
         title: "Shiva Tandava Stotram",
+        searchTerms: "शिव ताण्डव स्तोत्रम् तांडव रावण tandav stotra ravan",
         description: "Ravana's powerful composition praising Shiva's cosmic dance.",
         txtUrl: `${TXT_PATH}/shiva-tandava-stotram.txt`,
         hoverColor: "var(--bauhaus-rust)", // Dynamic / Fire
@@ -312,6 +338,7 @@ const vedasData = [
     {
         id: "27",
         title: "Sri Rudram Laghunyasam",
+        searchTerms: "श्री रुद्रम् लघुन्यासम् laghu nyasa nyasam",
         description: "Preparatory purifying mantras chanted before Sri Rudram.",
         txtUrl: `${TXT_PATH}/sri-rudram-laghunyasam.txt`,
         hoverColor: "var(--bauhaus-violet)",
@@ -323,6 +350,7 @@ const vedasData = [
     {
         id: "28",
         title: "Sri Shiv Rudrashtakam",
+        searchTerms: "शिव रुद्राष्टकम् तुलसीदास namami shamishan rudra ashtakam tulsidas",
         description: "Goswami Tulsidas's beautiful eight-verse hymn to Lord Shiva.",
         txtUrl: `${TXT_PATH}/sri-shiv-rudrashtakam.txt`,
         hiUrl: `${MEANING_PATH}/sri-shiv-rudrashtakam-hi.txt`,
@@ -336,6 +364,7 @@ const vedasData = [
     {
         id: "29",
         title: "Sri Suktam",
+        searchTerms: "श्री सूक्तम् लक्ष्मी shri sukta lakshmi laxmi",
         description: "Vedic hymn invoking Goddess Lakshmi for wealth and prosperity.",
         txtUrl: `${TXT_PATH}/sri-suktam.txt`,
         hiUrl: `${MEANING_PATH}/sri-suktam-hi.txt`,
@@ -348,6 +377,7 @@ const vedasData = [
     {
         id: "30",
         title: "Kshama Prarthana",
+        searchTerms: "क्षमा प्रार्थना forgiveness",
         description: "Concluding prayers seeking forgiveness for any errors during chanting.",
         txtUrl: `${TXT_PATH}/kshama-prarthana.txt`,
         hiUrl: `${MEANING_PATH}/kshama-prarthana-hi.txt`,
@@ -359,6 +389,7 @@ const vedasData = [
     {
         id: "31",
         title: "Devi Aparadha Kshamapana Stotram",
+        searchTerms: "देवी अपराध क्षमापण स्तोत्रम् देव्यपराध devyaparadha",
         description: "A prayer seeking forgiveness from the Divine Mother for transgressions.",
         txtUrl: `${TXT_PATH}/devi-aparadha-kshamapana-stotram.txt`,
         hiUrl: `${MEANING_PATH}/devi-aparadha-kshamapana-stotram-hi.txt`,
@@ -371,6 +402,7 @@ const vedasData = [
     {
         id: "32",
         title: "Isha Upanishad",
+        searchTerms: "ईशावास्य उपनिषद् ईश ishavasya ishopanishad",
         description: "One of the principal Upanishads focusing on the nature of the Supreme.",
         txtUrl: `${TXT_PATH}/isha-upanishad.txt`,
         hiUrl: `${MEANING_PATH}/isha-upanishad-hi.txt`,
@@ -382,6 +414,7 @@ const vedasData = [
     {
         id: "33",
         title: "Mandukya Upanishad",
+        searchTerms: "माण्डूक्य उपनिषद् mandukya om",
         description: "Profound text expounding the syllable OM and the states of consciousness.",
         txtUrl: `${TXT_PATH}/mandukya-upanishad.txt`,
         hiUrl: `${MEANING_PATH}/mandukya-upanishad-hi.txt`,
@@ -393,6 +426,7 @@ const vedasData = [
     {
         id: "34",
         title: "Nama Ramayana",
+        searchTerms: "नाम रामायणम् राम naam ramayan",
         description: "The entire story of Lord Rama condensed into a series of divine names.",
         txtUrl: `${TXT_PATH}/nama-ramayana.txt`,
         hiUrl: `${MEANING_PATH}/nama-ramayana-hi.txt`,
@@ -406,6 +440,7 @@ const vedasData = [
     {
         id: "35",
         title: "Vishnu Suktam",
+        searchTerms: "विष्णु सूक्तम् vishnu sukta",
         description: "A sacred hymn honoring Lord Vishnu's eternal omnipresence.",
         txtUrl: `${TXT_PATH}/vishnu-suktam.txt`,
         hiUrl: `${MEANING_PATH}/vishnu-suktam-hi.txt`,
@@ -419,6 +454,7 @@ const vedasData = [
     {
         id: "36",
         title: "Hanuman Chalisa",
+        searchTerms: "हनुमान चालीसा बजरंगबली hanuman bajrang bali tulsidas",
         description: "Forty powerful verses praising Lord Hanuman's devotion, immense strength, and glory.",
         txtUrl: `${TXT_PATH}/hanuman-chalisa.txt`,
         hiUrl: `${MEANING_PATH}/hanuman-chalisa-hi.txt`,
@@ -432,6 +468,7 @@ const vedasData = [
     {
         id: "37",
         title: "Shri Gananayaka Ashtakam",
+        searchTerms: "श्री गणनायक अष्टकम् गणेश gananayakashtakam ganesh",
         description: "A powerful eight-verse hymn dedicated to Lord Ganesha for removing obstacles and attaining success.",
         txtUrl: `${TXT_PATH}/sri-gananayakashtakam.txt`,
         hiUrl: `${MEANING_PATH}/sri-gananayakashtakam-hi.txt`,
@@ -445,6 +482,7 @@ const vedasData = [
     {
         id: "38",
         title: "Ganesha Suktam",
+        searchTerms: "श्री गणेश सूक्तम् ganesh sukta",
         description: "A powerful Vedic hymn dedicated to Lord Ganesha, the remover of obstacles.",
         txtUrl: `${TXT_PATH}/ganesha-suktam.txt`,
         hiUrl: `${MEANING_PATH}/ganesha-suktam-hi.txt`,
@@ -458,6 +496,7 @@ const vedasData = [
     {
         id: "39",
         title: "Sarva Devatha Gayatri",
+        searchTerms: "सर्व देवता गायत्री मन्त्र gayatri mantra",
         description: "Sacred Gayatri mantras invoking multiple Vedic deities.",
         txtUrl: `${TXT_PATH}/sarva-devatha-gayatri.txt`,
         hiUrl: `${MEANING_PATH}/sarva-devatha-gayatri-hi.txt`,
@@ -469,6 +508,7 @@ const vedasData = [
     {
         id: "40",
         title: "Swasti Vachaka Sloka",
+        searchTerms: "स्वस्ति वाचक श्लोक swasti vachan shloka",
         description: "Auspicious Vedic benedictions invoking peace and universal well-being.",
         txtUrl: `${TXT_PATH}/swasti-vachaka-sloka.txt`,
         hiUrl: `${MEANING_PATH}/swasti-vachaka-sloka-hi.txt`,

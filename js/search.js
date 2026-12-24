@@ -15,6 +15,9 @@ document.addEventListener('DOMContentLoaded', () => {
         searchInput.focus(); // Instantly readies the keyboard
     });
 
+    // Reaching the field with the keyboard opens it too
+    searchInput.addEventListener('focus', () => searchContainer.classList.add('expanded'));
+
     // 2. Handle Closing the Box (If clicked outside and empty)
     document.addEventListener('click', (e) => {
         // If they click anywhere outside the search container, and the input is empty

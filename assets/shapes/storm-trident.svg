@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Rudra's trident inside turning storm rings -->
+  <g opacity=".75"><path d="M130.8 15.4 A90 90 0 0 1 157.9 168.9" fill="none" stroke="#000" stroke-width="9"/><path d="M115.6 188.6 A90 90 0 0 1 22.1 145.0" fill="none" stroke="#000" stroke-width="9"/><path d="M10.3 107.8 A90 90 0 0 1 69.2 15.4" fill="none" stroke="#000" stroke-width="9"/><path d="M162.4 64.0 A72 72 0 0 1 130.4 165.3" fill="none" stroke="#000" stroke-width="7"/><path d="M87.5 170.9 A72 72 0 0 1 53.7 44.8" fill="none" stroke="#000" stroke-width="7"/><path d="M109.4 46.8 A54 54 0 0 1 154.0 100.0" fill="none" stroke="#000" stroke-width="6"/><path d="M141.4 134.7 A54 54 0 0 1 90.6 153.2" fill="none" stroke="#000" stroke-width="6"/><path d="M58.6 134.7 A54 54 0 0 1 69.0 55.8" fill="none" stroke="#000" stroke-width="6"/></g>
+  <path d="M95 60 H105 V196 H95 Z M100 8 L112 34 L105 60 H95 L88 34 Z"/>
+  <path d="M100 84 Q58 84 60 26 L74 48 Q74 70 100 72 Q126 70 126 48 L140 26 Q142 84 100 84 Z"/>
+  <path d="M82 100 L118 126 V100 L82 126 Z"/>
+</svg>

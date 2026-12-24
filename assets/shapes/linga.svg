@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Shiva linga with three lines of ash, on its tiered base under a water pot -->
+  <path d="M62 128 V74 A38 38 0 0 1 138 74 V128 Z M70 78 H130 V84 H70 Z M70 92 H130 V98 H70 Z M70 106 H130 V112 H70 Z" fill-rule="evenodd"/>
+  <path d="M20 134 H180 L190 144 L172 154 H36 Z"/><path d="M60 158 H140 V170 H60 Z" opacity=".6"/><path d="M36 174 H164 V186 H36 Z"/>
+  <path d="M84 2 H116 L108 16 H92 Z"/><path d="M100 20 V32" fill="none" stroke="#000" stroke-width="5" stroke-dasharray="5 4"/>
+  <path d="M46 122 V76 A54 54 0 0 1 154 76 V122" fill="none" stroke="#000" stroke-width="5" opacity=".6"/>
+</svg>

@@ -78,7 +78,7 @@ npm start          # http://localhost:4173/vedam-web/
 
 GitHub Pages publishes every push to `main`. The tests run on each push too, but they do not hold back publishing, so run `npm test` first.
 
-**On every release, raise `CACHE_NAME` in `sw.js`** (for example `vedam-v19` to `vedam-v20`). Without it, people who already use the app keep the old version.
+**On every release, raise `CACHE_NAME` in `sw.js`** (for example `vedam-v20` to `vedam-v21`). Without it, people who already use the app keep the old version.
 
 If an image changed, raise `ART_CACHE` as well. Images are kept between versions so that updates stay small.
 
@@ -103,6 +103,7 @@ css/                    The rest: one file for each part of the page
 assets/txts/            The Sanskrit texts
 assets/meanings/        The meanings: name-hi.txt and name-en.txt
 assets/svgs/            Deity artwork and card icons
+assets/shapes/          Drawn shapes behind the cards
 assets/icons/           App icons and the picture shown when a link is shared
 tests/                  Browser checks and the local server
 .github/                The test workflow, issue form and README pictures
@@ -110,7 +111,7 @@ tests/                  Browser checks and the local server
 
 ## Common changes
 
-- **Add a text:** put it in `assets/txts/`, add an entry to `js/data.js`, and list the file in `sw.js`.
+- **Add a text:** put it in `assets/txts/`, add an entry to `js/data.js`, and list the file in `sw.js`. Give it a `cardShape` and `hoverColor` that no other card uses.
 - **Add a meaning:** add the `-hi.txt` and `-en.txt` files to `assets/meanings/`, set `hiUrl` and `enUrl` on the text, and list both files in `sw.js`.
 - **Make a text easier to find:** add words to its `searchTerms` in `js/data.js`.
 - **Add a filter:** add it to `filterConfig` in `js/render.js`. Its value must match a tag or part of a title.

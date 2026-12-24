@@ -19,12 +19,24 @@ test.afterEach(() => expect(errors).toEqual([]));
 
 test('every file in the text list exists and is saved for offline use', () => {
     const saved = [...read('sw.js').matchAll(/'\.\/([^']+)'/g)].map(match => match[1]);
-    const used = texts.flatMap(text => [text.txtUrl, text.hiUrl, text.enUrl, text.bgSvg, text.iconSvg]).filter(Boolean);
+    const used = texts.flatMap(text => [text.txtUrl, text.hiUrl, text.enUrl, text.bgSvg, text.iconSvg]).filter(Boolean)
+        .concat(readdirSync(join(root, 'assets/shapes')).map(file => `assets/shapes/${file}`));
     const code = ['css', 'js'].flatMap(folder => readdirSync(join(root, folder)).map(file => `${folder}/${file}`));
 
     for (const file of [...used, ...saved]) expect(existsSync(join(root, file)), `${file} is missing`).toBe(true);
     for (const file of [...used, ...code]) expect(saved, `${file} is not listed in sw.js`).toContain(file);
     expect(new Set(texts.map(text => text.id)).size).toBe(texts.length);
+});
+
+test('every card has its own shape and its own colour', () => {
+    const css = read('css/card.css');
+    const colours = read('css/variables.css');
+    for (const text of texts) {
+        expect(css, `${text.cardShape} has no style`).toMatch(new RegExp(`\\.${text.cardShape}\\b`));
+        expect(colours, `${text.hoverColor} is not defined`).toContain(`${text.hoverColor.slice(4, -1)}:`);
+    }
+    expect(new Set(texts.map(text => text.cardShape)).size).toBe(texts.length);
+    expect(new Set(texts.map(text => text.hoverColor)).size).toBe(texts.length);
 });
 
 test('the main page lists every text and nothing runs off the side', async ({ page }) => {

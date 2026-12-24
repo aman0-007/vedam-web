@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Five linked rings for the five syllables na, ma, shi, va, ya -->
+  <g transform="rotate(0 100 100)"><circle cx="100" cy="60" r="38" fill="none" stroke="#000" stroke-width="7"/><circle cx="100" cy="36" r="10"/></g>
+  <g transform="rotate(72 100 100)"><circle cx="100" cy="60" r="38" fill="none" stroke="#000" stroke-width="7"/><circle cx="100" cy="36" r="10"/></g>
+  <g transform="rotate(144 100 100)"><circle cx="100" cy="60" r="38" fill="none" stroke="#000" stroke-width="7"/><circle cx="100" cy="36" r="10"/></g>
+  <g transform="rotate(216 100 100)"><circle cx="100" cy="60" r="38" fill="none" stroke="#000" stroke-width="7"/><circle cx="100" cy="36" r="10"/></g>
+  <g transform="rotate(288 100 100)"><circle cx="100" cy="60" r="38" fill="none" stroke="#000" stroke-width="7"/><circle cx="100" cy="36" r="10"/></g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#000" stroke-width="5" opacity=".6"/><circle cx="100" cy="100" r="9"/>
+</svg>

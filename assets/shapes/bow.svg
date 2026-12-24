@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bow drawn with an arrow before the rising sun of the solar dynasty -->
+  <g transform="rotate(45 100 100)">
+  <path d="M22 92 A78 78 0 0 1 178 92" fill="none" stroke="#000" stroke-width="12"/><path d="M40 92 A60 60 0 0 1 160 92" fill="none" stroke="#000" stroke-width="4"/>
+  <circle cx="22" cy="95" r="8"/><circle cx="178" cy="95" r="8"/>
+  <path d="M22 96 L100 150 L178 96" fill="none" stroke="#000" stroke-width="4"/>
+  <path d="M96 0 H104 V176 H96 Z M100 -26 L118 8 H82 Z"/>
+  <path d="M96 150 L80 166 V186 L96 170 Z M104 150 L120 166 V186 L104 170 Z"/></g>
+  <g opacity=".55" transform="translate(24 24)"><path d="M14.0 -6.0 L14.0 -26.0" fill="none" stroke="#000" stroke-width="6"/><path d="M24.0 -3.3 L34.0 -20.6" fill="none" stroke="#000" stroke-width="6"/><path d="M31.3 4.0 L48.6 -6.0" fill="none" stroke="#000" stroke-width="6"/><path d="M34.0 14.0 L54.0 14.0" fill="none" stroke="#000" stroke-width="6"/><path d="M31.3 24.0 L48.6 34.0" fill="none" stroke="#000" stroke-width="6"/><path d="M24.0 31.3 L34.0 48.6" fill="none" stroke="#000" stroke-width="6"/><path d="M14.0 34.0 L14.0 54.0" fill="none" stroke="#000" stroke-width="6"/><path d="M4.0 31.3 L-6.0 48.6" fill="none" stroke="#000" stroke-width="6"/><path d="M-3.3 24.0 L-20.6 34.0" fill="none" stroke="#000" stroke-width="6"/><path d="M-6.0 14.0 L-26.0 14.0" fill="none" stroke="#000" stroke-width="6"/><path d="M-3.3 4.0 L-20.6 -6.0" fill="none" stroke="#000" stroke-width="6"/><path d="M4.0 -3.3 L-6.0 -20.6" fill="none" stroke="#000" stroke-width="6"/><circle cx="14" cy="14" r="13"/></g>
+</svg>

@@ -38,9 +38,22 @@
     --bauhaus-periwinkle: #7C83FD;  /* Soft electric blue-violet */
     --bauhaus-steel: #4F8FBF;       /* Industrial blueprint blue */
     --bauhaus-sky: #5BC0EB;         /* Clear drafting-table sky */
-    --bauhaus-aqua: #1EA896;        /* Oxidized copper green-blue */
     --bauhaus-sage: #84A98C;        /* Muted botanical green */
     --bauhaus-sand: #D4A373;        /* Warm kraft-paper tan */
+
+    /* One colour per card: no two cards share a colour */
+    --bauhaus-lotus: #F27BD3;       /* Lotus pink */
+    --bauhaus-hibiscus: #FF8FA3;    /* Soft hibiscus, Ganesha's flower */
+    --bauhaus-rosewood: #AB7378;    /* Muted red wood */
+    --bauhaus-citrine: #EDE75A;     /* Clear lemon gold */
+    --bauhaus-seafoam: #8FE3BF;     /* Calm pale green */
+    --bauhaus-jade: #52B96A;        /* Fresh leaf green */
+    --bauhaus-cornflower: #8DB4F5;  /* Soft clear blue */
+    --bauhaus-cosmos: #8D99AE;      /* Night-sky grey blue */
+    --bauhaus-copper: #A9713F;      /* Beaten copper */
+    --bauhaus-ash: #B8B0A2;         /* Sacred ash (bhasma) */
+    --bauhaus-kesari: #FF7F3F;      /* Saffron flag orange */
+    --bauhaus-glacier: #9FDCE0;     /* Kailash ice blue */
 
     /* Typography */
     --font-main: 'Jost', sans-serif;

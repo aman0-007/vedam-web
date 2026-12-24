@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Sharada's veena: two gourds, frets, strings and sound rings -->
+  <g transform="rotate(42 100 100)">
+  <path d="M92 14 H108 V150 H92 Z M92 14 Q92 -10 112 -8 Q126 -4 120 10 Q114 16 108 8 V14 Z" opacity=".65"/><path d="M89 52 H111" fill="none" stroke="#000" stroke-width="4"/><path d="M89 63 H111" fill="none" stroke="#000" stroke-width="4"/><path d="M89 74 H111" fill="none" stroke="#000" stroke-width="4"/><path d="M89 85 H111" fill="none" stroke="#000" stroke-width="4"/><path d="M89 96 H111" fill="none" stroke="#000" stroke-width="4"/><path d="M89 107 H111" fill="none" stroke="#000" stroke-width="4"/><path d="M89 118 H111" fill="none" stroke="#000" stroke-width="4"/><path d="M89 129 H111" fill="none" stroke="#000" stroke-width="4"/>
+  <circle cx="100" cy="166" r="34" fill="none" stroke="#000" stroke-width="8"/><circle cx="100" cy="166" r="20" fill="none" stroke="#000" stroke-width="5"/><circle cx="100" cy="166" r="8"/>
+  <path d="M76 24 a24 24 0 1 0 0.1 0 Z M76 36 a12 12 0 1 1 -0.1 0 Z" fill-rule="evenodd"/>
+  <path d="M118 20 H128 M118 30 H128 M118 40 H128" fill="none" stroke="#000" stroke-width="5"/></g>
+  <g opacity=".6"><path d="M118.6 106.8 A56 56 0 0 1 102.0 168.9" fill="none" stroke="#000" stroke-width="6"/><path d="M135.5 100.7 A74 74 0 0 1 113.6 182.7" fill="none" stroke="#000" stroke-width="6"/><path d="M152.5 94.5 A92 92 0 0 1 125.1 196.5" fill="none" stroke="#000" stroke-width="6"/><path d="M169.4 88.4 A110 110 0 0 1 136.7 210.3" fill="none" stroke="#000" stroke-width="6"/></g>
+</svg>

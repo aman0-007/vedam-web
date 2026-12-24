@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Geometric Ganesha: crown, ringed ears, curling trunk and a single tusk -->
+  <g transform="translate(4 -14)"><path d="M66 100 m0 -50 a50 50 0 0 0 0 100" fill="none" stroke="#000" stroke-width="8"/><path d="M66 100 m0 -34 a34 34 0 0 0 0 68" fill="none" stroke="#000" stroke-width="8"/><path d="M66 100 m0 -18 a18 18 0 0 0 0 36" fill="none" stroke="#000" stroke-width="8"/></g><g transform="matrix(-1 0 0 1 196 -14)"><path d="M66 100 m0 -50 a50 50 0 0 0 0 100" fill="none" stroke="#000" stroke-width="8"/><path d="M66 100 m0 -34 a34 34 0 0 0 0 68" fill="none" stroke="#000" stroke-width="8"/><path d="M66 100 m0 -18 a18 18 0 0 0 0 36" fill="none" stroke="#000" stroke-width="8"/></g>
+  <path d="M100 4 L128 44 H72 Z"/><path d="M68 50 H132 V58 H68 Z"/>
+  <path d="M74 64 H126 V104 Q126 122 112 126 Q104 160 128 164 Q144 166 144 150 H158 Q160 182 128 182 Q82 180 88 126 Q74 120 74 104 Z M84 84 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M106 84 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0" fill-rule="evenodd"/>
+  <path d="M124 122 L150 136 L122 134 Z"/>
+</svg>

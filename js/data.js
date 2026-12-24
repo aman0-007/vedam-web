@@ -13,8 +13,8 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/ganapati-prarthana.txt`,
         hiUrl: `${MEANING_PATH}/ganapati-prarthana-hi.txt`,
         enUrl: `${MEANING_PATH}/ganapati-prarthana-en.txt`,
-        hoverColor: "var(--bauhaus-coral)",
-        cardShape: "bg-shape-17", // Target/Bullseye for the starting prayer
+        hoverColor: "var(--bauhaus-hibiscus)",
+        cardShape: "art-ganesha",
         tags: ["Ganesha", "Prarthana", "Rudram"],
         bgSvg: `${SVG_PATH}/ganesh-bg.svg`,
         iconSvg: `${SVG_PATH}/ganesh-icon.svg`
@@ -28,7 +28,7 @@ const vedasData = [
         hiUrl: `${MEANING_PATH}/sri-rudram-namakam-hi.txt`,
         enUrl: `${MEANING_PATH}/sri-rudram-namakam-en.txt`,
         hoverColor: "var(--bauhaus-slate)", // Ash / Bhasma
-        cardShape: "bg-shape-21", // Speed lines for the roaring storm
+        cardShape: "art-storm-trident",
         bgSvg: `${SVG_PATH}/adiyogi-bg.svg`,
         iconSvg: `${SVG_PATH}/shiv-tilak-icon.svg`,
         tags: ["Shiva", "Suktam", "Rudram", "Monday"]
@@ -42,7 +42,7 @@ const vedasData = [
         hiUrl: `${MEANING_PATH}/sri-rudram-chamakam-hi.txt`,
         enUrl: `${MEANING_PATH}/sri-rudram-chamakam-en.txt`,
         hoverColor: "var(--bauhaus-rust)", // Earthy / Rudraksha
-        cardShape: "bg-shape-18", // Stepped Ziggurat (building desires)
+        cardShape: "art-fire-altar",
         bgSvg: `${SVG_PATH}/rudra-bg.svg`,
         iconSvg: `${SVG_PATH}/shiv-tilak-icon.svg`,
         tags: ["Shiva", "Suktam", "Rudram", "Monday"]
@@ -56,7 +56,7 @@ const vedasData = [
         hiUrl: `${MEANING_PATH}/shivopasana-mantra-hi.txt`,
         enUrl: `${MEANING_PATH}/shivopasana-mantra-en.txt`,
         hoverColor: "var(--bauhaus-indigo)", // Deep meditation
-        cardShape: "bg-shape-28", // Heavy U-Curve
+        cardShape: "art-linga",
         bgSvg: `${SVG_PATH}/trishool-bg.svg`,
         iconSvg: `${SVG_PATH}/shiv-tilak-icon.svg`,
         tags: ["Shiva", "Mantra", "Rudram", "Monday"]
@@ -69,8 +69,8 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/mantra-pushpam.txt`,
         hiUrl: `${MEANING_PATH}/mantra-pushpam-hi.txt`,
         enUrl: `${MEANING_PATH}/mantra-pushpam-en.txt`,
-        hoverColor: "var(--bauhaus-pink)", // Lotus/Flowers
-        cardShape: "bg-shape-25", // Alternating quadrant petals
+        hoverColor: "var(--bauhaus-lotus)",
+        cardShape: "art-flower",
         tags: ["Generic", "Mantra", "Rudram"]
     },
     {
@@ -79,7 +79,7 @@ const vedasData = [
         searchTerms: "भाग्यसूक्तम् भाग्य सूक्त प्रातः सूक्त pratah suktam bhagyam luck",
         description: "Hymn for luck, wealth, and prosperity.",
         txtUrl: `${TXT_PATH}/bhagya-suktam.txt`,
-        hoverColor: "var(--bauhaus-mustard)", // Golden wealth
+        hoverColor: "var(--bauhaus-citrine)",
         cardShape: "bg-shape-20", // Rising semi-circle (growth)
         tags: ["Surya", "Suktam", "Sunday"]
     },
@@ -143,7 +143,7 @@ const vedasData = [
         hiUrl: `${MEANING_PATH}/shri-rama-stotram-hi.txt`,
         enUrl: `${MEANING_PATH}/shri-rama-stotram-en.txt`,
         hoverColor: "var(--bauhaus-blue)",
-        cardShape: "bg-shape-27", // Typographic bars (Order/Dharma)
+        cardShape: "art-bow",
         tags: ["Rama", "Stotram", "Thursday"],
         bgSvg: `${SVG_PATH}/vishnu-bg.svg`,
         iconSvg: `${SVG_PATH}/vishnu-tilak-icon.svg`
@@ -157,7 +157,7 @@ const vedasData = [
         hiUrl: `${MEANING_PATH}/shri-sharada-stotram-hi.txt`,
         enUrl: `${MEANING_PATH}/shri-sharada-stotram-en.txt`,
         hoverColor: "var(--bauhaus-mint)",
-        cardShape: "bg-shape-4", // Archway (Temple of knowledge)
+        cardShape: "art-veena",
         bgSvg: `${SVG_PATH}/devi-bg.webp`,
         tags: ["Devi", "Stotram", "Wednesday"]
     },
@@ -241,7 +241,7 @@ const vedasData = [
         description: "Hymn praising Goddess Durga, slayer of Mahishasura.",
         txtUrl: `${TXT_PATH}/mahishasura-mardini-stotram.txt`,
         hoverColor: "var(--bauhaus-brick)", // Fierce fired-brick red
-        cardShape: "bg-shape-10", // Heavy right-angled triangle
+        cardShape: "art-buffalo-spear",
         bgSvg: `${SVG_PATH}/devi-bg.webp`,
         tags: ["Devi", "Stotram", "Friday"]
     },
@@ -266,8 +266,8 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/narayana-suktam.txt`,
         hiUrl: `${MEANING_PATH}/narayana-suktam-hi.txt`,
         enUrl: `${MEANING_PATH}/narayana-suktam-en.txt`,
-        hoverColor: "var(--bauhaus-blue)",
-        cardShape: "bg-shape-7", // Crossing beams (Cosmic web)
+        hoverColor: "var(--bauhaus-cornflower)",
+        cardShape: "art-discus",
         bgSvg: `${SVG_PATH}/narayan-bg.svg`,
         iconSvg: `${SVG_PATH}/narayan-tilak-icon.svg`,
         tags: ["Vishnu", "Suktam", "Thursday"]
@@ -289,8 +289,8 @@ const vedasData = [
         searchTerms: "पुरुष सूक्तम् purush sukta",
         description: "Profound Vedic hymn describing the cosmic being.",
         txtUrl: `${TXT_PATH}/purusha-suktam.txt`,
-        hoverColor: "var(--bauhaus-slate)",
-        cardShape: "bg-shape-26", // Floating ziggurat
+        hoverColor: "var(--bauhaus-cosmos)",
+        cardShape: "art-cosmic-being",
         bgSvg: `${SVG_PATH}/narayan-2-bg.svg`,
         iconSvg: `${SVG_PATH}/vishnu-tilak-icon.svg`,
         tags: ["Vishnu", "Suktam", "Thursday"]
@@ -303,7 +303,7 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/shiva-margabandhu-stotram.txt`,
         hiUrl: `${MEANING_PATH}/shiva-margabandhu-stotram-hi.txt`,
         enUrl: `${MEANING_PATH}/shiva-margabandhu-stotram-en.txt`,
-        hoverColor: "var(--bauhaus-mint)",
+        hoverColor: "var(--bauhaus-jade)",
         cardShape: "bg-shape-24", // Structural L-Beam (Protection)
         bgSvg: `${SVG_PATH}/shiva-bg.svg`,
         iconSvg: `${SVG_PATH}/shiv-tilak-icon.svg`,
@@ -318,7 +318,7 @@ const vedasData = [
         hiUrl: `${MEANING_PATH}/shiva-panchakshara-stotram-hi.txt`,
         enUrl: `${MEANING_PATH}/shiva-panchakshara-stotram-en.txt`,
         hoverColor: "var(--bauhaus-saffron)", // Saffron / renunciate's robe
-        cardShape: "bg-shape-5", // Isometric Diamond
+        cardShape: "art-five-rings",
         bgSvg: `${SVG_PATH}/trishool-bg.svg`,
         iconSvg: `${SVG_PATH}/shiv-tilak-icon.svg`,
         tags: ["Shiva", "Stotram", "Monday"]
@@ -329,8 +329,8 @@ const vedasData = [
         searchTerms: "शिव ताण्डव स्तोत्रम् तांडव रावण tandav stotra ravan",
         description: "Ravana's powerful composition praising Shiva's cosmic dance.",
         txtUrl: `${TXT_PATH}/shiva-tandava-stotram.txt`,
-        hoverColor: "var(--bauhaus-rust)", // Dynamic / Fire
-        cardShape: "bg-shape-2", // Heavy bracket (Stomping foot)
+        hoverColor: "var(--bauhaus-copper)",
+        cardShape: "art-ring-of-fire",
         bgSvg: `${SVG_PATH}/rudra-bg.svg`,
         iconSvg: `${SVG_PATH}/shiv-tilak-icon.svg`,
         tags: ["Shiva", "Stotram", "Monday"]
@@ -341,8 +341,8 @@ const vedasData = [
         searchTerms: "श्री रुद्रम् लघुन्यासम् laghu nyasa nyasam",
         description: "Preparatory purifying mantras chanted before Sri Rudram.",
         txtUrl: `${TXT_PATH}/sri-rudram-laghunyasam.txt`,
-        hoverColor: "var(--bauhaus-violet)",
-        cardShape: "bg-shape-6", // Radar/Expanding corner (Purification)
+        hoverColor: "var(--bauhaus-ash)",
+        cardShape: "art-ripples",
         bgSvg: `${SVG_PATH}/adiyogi-bg.svg`,
         iconSvg: `${SVG_PATH}/shiv-tilak-icon.svg`,
         tags: ["Shiva", "Rudram", "Monday"]
@@ -355,7 +355,7 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/sri-shiv-rudrashtakam.txt`,
         hiUrl: `${MEANING_PATH}/sri-shiv-rudrashtakam-hi.txt`,
         enUrl: `${MEANING_PATH}/sri-shiv-rudrashtakam-en.txt`,
-        hoverColor: "var(--bauhaus-cyan)",
+        hoverColor: "var(--bauhaus-glacier)",
         cardShape: "bg-shape-16", // Stark mathematical plus/cross
         bgSvg: `${SVG_PATH}/trishool-bg.svg`,
         iconSvg: `${SVG_PATH}/shiv-tilak-icon.svg`,
@@ -382,7 +382,7 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/kshama-prarthana.txt`,
         hiUrl: `${MEANING_PATH}/kshama-prarthana-hi.txt`,
         enUrl: `${MEANING_PATH}/kshama-prarthana-en.txt`,
-        hoverColor: "var(--bauhaus-aqua)", // Calm water
+        hoverColor: "var(--bauhaus-seafoam)",
         cardShape: "bg-shape-35", // Triple sine waves (peace / resolution)
         tags: ["Generic", "Prarthana", "Rudram"]
     },
@@ -459,7 +459,7 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/hanuman-chalisa.txt`,
         hiUrl: `${MEANING_PATH}/hanuman-chalisa-hi.txt`,
         enUrl: `${MEANING_PATH}/hanuman-chalisa-en.txt`,
-        hoverColor: "var(--bauhaus-orange)", // Saffron/Orange representing Bajrangbali
+        hoverColor: "var(--bauhaus-kesari)",
         cardShape: "bg-shape-36", // Eight-point compass star (radiant strength)
         bgSvg: `${SVG_PATH}/ram-darbar-bg.svg`,
         iconSvg: `${SVG_PATH}/hanuman-gada-icon.svg`,
@@ -487,7 +487,7 @@ const vedasData = [
         txtUrl: `${TXT_PATH}/ganesha-suktam.txt`,
         hiUrl: `${MEANING_PATH}/ganesha-suktam-hi.txt`,
         enUrl: `${MEANING_PATH}/ganesha-suktam-en.txt`,
-        hoverColor: "var(--bauhaus-coral)", // Red/Coral matches Ganesha
+        hoverColor: "var(--bauhaus-rosewood)",
         cardShape: "bg-shape-34", // Quarter-circle tile quilt (playful, rounded, auspicious)
         bgSvg: `${SVG_PATH}/ganesh-bg.svg`,
         iconSvg: `${SVG_PATH}/ganesh-icon.svg`,

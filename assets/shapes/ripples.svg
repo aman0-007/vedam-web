@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- A drop of purifying water and the ripples it makes -->
+  <path d="M100 4 Q138 54 132 80 A33 33 0 0 1 68 80 Q62 54 100 4 Z" fill-rule="evenodd"/>
+  <g fill="none" stroke="#000"><ellipse cx="100" cy="146" rx="26" ry="9" stroke-width="7"/><ellipse cx="100" cy="146" rx="50" ry="21" stroke-width="7" opacity=".85"/><ellipse cx="100" cy="146" rx="74" ry="34" stroke-width="7" opacity=".7"/><ellipse cx="100" cy="146" rx="97" ry="48" stroke-width="6" opacity=".5"/></g>
+</svg>

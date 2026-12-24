@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Stepped fire altar with rising flames: each step a wish fulfilled -->
+  <path d="M58 112 H142 V130 H58 Z" opacity="1"/><path d="M40 134 H160 V152 H40 Z" opacity="0.7"/><path d="M22 156 H178 V174 H22 Z" opacity="1"/><path d="M4 178 H196 V196 H4 Z" opacity="0.7"/>
+  <path d="M100 6 Q142 46 132 78 Q126 104 100 106 Q74 104 68 78 Q64 58 80 40 Q82 56 90 58 Q86 30 100 6 Z M100 56 Q118 74 112 88 Q108 96 100 96 Q90 96 88 86 Q88 72 100 56 Z" fill-rule="evenodd"/>
+  <path d="M42 106 Q26 88 44 60 Q46 78 58 84 Q62 98 54 106 Z M158 106 Q174 88 156 60 Q154 78 142 84 Q138 98 146 106 Z" opacity=".7"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- The buffalo demon's horns and striped face, pierced by Durga's spear -->
+  <path d="M70 84 Q18 80 14 14 Q-14 104 66 116 Z M130 84 Q182 80 186 14 Q214 104 134 116 Z"/>
+  <path d="M66 78 H134 L140 112 L118 176 H82 L60 112 Z M76 108 L94 116 L78 122 Z M124 108 L106 116 L122 122 Z M90 158 a5 5 0 1 0 .1 0 Z M110 158 a5 5 0 1 0 .1 0 Z" fill-rule="evenodd" opacity=".65"/>
+  <path d="M58 122 L34 132 L56 140 Z M142 122 L166 132 L144 140 Z"/>
+  <path d="M95 -2 H105 V96 H95 Z M100 138 L116 104 L100 90 L84 104 Z"/>
+  <path d="M80 10 H120 M84 22 H116" fill="none" stroke="#000" stroke-width="6"/><path d="M80 186 H120" fill="none" stroke="#000" stroke-width="8"/>
+</svg>

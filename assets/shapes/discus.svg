@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Narayana's discus: a flaming rim, sixteen spokes and a lotus hub -->
+  <g>
+  <g transform="rotate(0 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(22.5 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(45 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(67.5 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(90 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(112.5 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(135 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(157.5 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(180 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(202.5 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(225 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(247.5 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(270 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(292.5 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(315 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g>
+  <g transform="rotate(337.5 100 100)"><path d="M92 20 Q96 6 110 0 Q106 10 110 20 Z"/></g></g>
+  <circle cx="100" cy="100" r="74" fill="none" stroke="#000" stroke-width="10"/><circle cx="100" cy="100" r="60" fill="none" stroke="#000" stroke-width="4"/>
+  <g opacity=".7">
+  <g transform="rotate(0 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(22.5 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(45 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(67.5 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(90 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(112.5 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(135 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(157.5 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(180 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(202.5 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(225 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(247.5 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(270 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(292.5 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(315 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g>
+  <g transform="rotate(337.5 100 100)"><path d="M97 42 H103 L101.5 76 H98.5 Z"/></g></g>
+  <circle cx="100" cy="100" r="22" fill="none" stroke="#000" stroke-width="7"/><circle cx="100" cy="100" r="8"/>
+</svg>

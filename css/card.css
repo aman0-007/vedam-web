@@ -35,7 +35,7 @@
 }
 
 /* Fade out the static background when the card is hovered so the flood takes over cleanly */
-.pdf-card:hover .card-bg-geometry {
+.pdf-card:hover .card-bg-geometry.card-bg-geometry {
     opacity: 0;
 }
 
@@ -50,16 +50,6 @@
     background-image: 
         linear-gradient(90deg, var(--card-hover-color) 50%, transparent 50%),
         repeating-linear-gradient(0deg, var(--card-hover-color) 0, var(--card-hover-color) 10px, transparent 10px, transparent 20px);
-}
-
-/* Shape 2: Heavy Constructivist L-Bracket */
-.bg-shape-2 {
-    width: 220px;
-    height: 180px;
-    bottom: 20px;
-    left: -20px;
-    background-color: var(--card-hover-color);
-    clip-path: polygon(0 0, 100% 0, 100% 35%, 35% 35%, 35% 100%, 0 100%);
 }
 
 /* Shape 3: Kinetic Sliced Triangle */
@@ -77,60 +67,6 @@
         transparent 40px
     );
     clip-path: polygon(100% 0, 100% 100%, 0 100%);
-}
-
-/* Shape 4: Bauhaus Archway with Structural Crossbar */
-.bg-shape-4 {
-    width: 140px;
-    height: 240px;
-    top: 20px;
-    left: 0;
-    background-image: linear-gradient(to bottom, transparent 45%, var(--card-hover-color) 45%, var(--card-hover-color) 55%, transparent 55%);
-    border: 30px solid var(--card-hover-color);
-    border-left: none;
-    border-radius: 0 240px 240px 0;
-}
-
-/* Shape 5: Split-Tone Isometric Diamond */
-.bg-shape-5 {
-    width: 180px;
-    height: 180px;
-    top: 25%;
-    left: -50px;
-    transform: rotate(45deg);
-    border: 25px solid var(--card-hover-color);
-    background-image: linear-gradient(135deg, var(--card-hover-color) 50%, transparent 50%);
-}
-
-/* Shape 6: Expanding Corner Radar / Quarter-Rings */
-.bg-shape-6 {
-    width: 180px;
-    height: 180px;
-    top: 0;
-    left: 0;
-    border-radius: 0 0 180px 0;
-    background-color: transparent;
-    background-image: radial-gradient(
-        circle at 0 0, 
-        var(--card-hover-color) 20%, 
-        transparent 20.5%, transparent 40%, 
-        var(--card-hover-color) 40.5%, var(--card-hover-color) 60%, 
-        transparent 60.5%, transparent 80%, 
-        var(--card-hover-color) 80.5%
-    );
-}
-
-/* Shape 7: Crossing diagonal architectural beams */
-.bg-shape-7 {
-    width: 100%;
-    height: 100%;
-    top: 0;
-    left: 0;
-    background-color: transparent;
-    background-image: 
-        linear-gradient(45deg, transparent 40%, var(--card-hover-color) 40%, var(--card-hover-color) 60%, transparent 60%),
-        linear-gradient(-45deg, transparent 40%, var(--card-hover-color) 40%, var(--card-hover-color) 60%, transparent 60%);
-    opacity: 0.1; /* Slightly lighter so it doesn't overwhelm text */
 }
 
 /* Shape 8: Fluted Column (was a plain pillar): vertical flutes with a capital and a base */
@@ -169,18 +105,6 @@
     inset: 14px;
     border: 6px solid var(--c);
     border-radius: 50%;
-}
-
-/* Shape 10: Contour Triangle (was a solid triangle): bands stepping out from the corner */
-.bg-shape-10 {
-    --c: var(--card-hover-color);
-    width: 220px;
-    height: 220px;
-    top: 0;
-    left: 0;
-    background-color: transparent;
-    background-image: repeating-linear-gradient(135deg, var(--c) 0, var(--c) 22px, transparent 22px, transparent 44px);
-    clip-path: polygon(0 0, 100% 0, 0 100%);
 }
 
 /* Shape 11: Industrial warning stripes anchored to bottom-right */
@@ -294,27 +218,6 @@
     mask-repeat: repeat;
 }
 
-/* Shape 17: Concentric Bauhaus Target / Bullseye (Top Right) */
-.bg-shape-17 {
-    width: 200px;
-    height: 200px;
-    top: -50px;
-    right: -50px;
-    border-radius: 50%;
-    background-color: transparent;
-    background: radial-gradient(circle, var(--card-hover-color) 20%, transparent 20%, transparent 40%, var(--card-hover-color) 40%, var(--card-hover-color) 60%, transparent 60%, transparent 80%, var(--card-hover-color) 80%);
-}
-
-/* Shape 18: Constructivist Stepped Ziggurat (Bottom Center) */
-.bg-shape-18 {
-    width: 160px;
-    height: 120px;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    clip-path: polygon(20% 100%, 20% 66%, 40% 66%, 40% 33%, 60% 33%, 60% 66%, 80% 66%, 80% 100%);
-}
-
 /* Shape 19: Architectural Checkerboard Grid (Full span, subtle) */
 .bg-shape-19 {
     width: 100%;
@@ -346,22 +249,6 @@
         repeating-conic-gradient(from -90deg at 50% 100%, var(--c) 0, var(--c) 6deg, transparent 6deg, transparent 15deg);
     -webkit-mask-image: var(--gap);
     mask-image: var(--gap);
-}
-
-/* Shape 21: Industrial Speed Lines (Vertical slice) */
-.bg-shape-21 {
-    width: 120px;
-    height: 100%;
-    top: 0;
-    left: 15%;
-    background-color: transparent;
-    background-image: repeating-linear-gradient(
-        -45deg,
-        transparent,
-        transparent 15px,
-        var(--card-hover-color) 15px,
-        var(--card-hover-color) 30px
-    );
 }
 
 /* Shape 22: Hollow Bauhaus Window Arch (Bottom Right) */
@@ -429,59 +316,6 @@
 .bg-shape-24::after {
     background-color: var(--card-hover-color);
     clip-path: polygon(14% 14%, 21% 14%, 21% 79%, 86% 79%, 86% 86%, 14% 86%);
-}
-
-/* Shape 25: Alternating Quadrant Circle (Classic Bauhaus Graphic) */
-.bg-shape-25 {
-    width: 180px;
-    height: 180px;
-    bottom: 20px;
-    left: -20px;
-    border-radius: 50%;
-    background-image: conic-gradient(
-        from 90deg, 
-        var(--card-hover-color) 90deg, 
-        transparent 90deg, transparent 180deg, 
-        var(--card-hover-color) 180deg, var(--card-hover-color) 270deg, 
-        transparent 270deg
-    );
-}
-
-/* Shape 26: Floating Isometric Ziggurat / Staircase */
-.bg-shape-26 {
-    width: 160px;
-    height: 160px;
-    top: -30px;
-    left: 45%;
-    transform: rotate(45deg);
-    background-color: var(--card-hover-color);
-    clip-path: polygon(0 0, 100% 0, 100% 25%, 75% 25%, 75% 50%, 50% 50%, 50% 75%, 25% 75%, 25% 100%, 0 100%);
-}
-
-/* Shape 27: Asymmetric Typographic Bars */
-.bg-shape-27 {
-    width: 160px;
-    height: 130px;
-    bottom: 30px;
-    right: 0;
-    background-image: 
-        linear-gradient(var(--card-hover-color), var(--card-hover-color)),
-        linear-gradient(var(--card-hover-color), var(--card-hover-color)),
-        linear-gradient(var(--card-hover-color), var(--card-hover-color));
-    background-size: 100% 30px, 60% 30px, 85% 30px;
-    background-position: 0 0, 100% 50px, 0 100px;
-    background-repeat: no-repeat;
-}
-
-/* Shape 28: Massive Industrial Hairpin / U-Curve */
-.bg-shape-28 {
-    width: 130px;
-    height: 180px;
-    top: 0;
-    right: 40px;
-    border: 35px solid var(--card-hover-color);
-    border-top: none;
-    border-radius: 0 0 100px 100px;
 }
 
 /* Shape 29: Constructivist Skyline (stepped bars of different heights) */
@@ -677,6 +511,43 @@
     -webkit-mask-image: radial-gradient(circle closest-side, transparent 30%, #000 31%);
     mask-image: radial-gradient(circle closest-side, transparent 30%, #000 31%);
 }
+
+/* --------------------------------------
+   DRAWN SHAPES (assets/shapes)
+   Each SVG is a stencil: the card's colour shows through it.
+---------------------------------------*/
+[class*="art-"] {
+    width: 210px;
+    height: 210px;
+    top: 50%;
+    right: 6px;
+    transform: translateY(-50%);
+    opacity: 0.3; /* Finer lines than the plain shapes, so a little stronger */
+    -webkit-mask: var(--shape) center / contain no-repeat;
+    mask: var(--shape) center / contain no-repeat;
+}
+
+/* Pale colours need more strength to show on a light card */
+body.light-theme .bg-shape-20,
+body.light-theme .bg-shape-35,
+body.light-theme .bg-shape-16,
+body.light-theme .art-ripples {
+    opacity: 0.45;
+}
+
+.art-bow { --shape: url("../assets/shapes/bow.svg"); }
+.art-buffalo-spear { --shape: url("../assets/shapes/buffalo-spear.svg"); }
+.art-cosmic-being { --shape: url("../assets/shapes/cosmic-being.svg"); }
+.art-discus { --shape: url("../assets/shapes/discus.svg"); }
+.art-fire-altar { --shape: url("../assets/shapes/fire-altar.svg"); }
+.art-five-rings { --shape: url("../assets/shapes/five-rings.svg"); }
+.art-flower { --shape: url("../assets/shapes/flower.svg"); }
+.art-ganesha { --shape: url("../assets/shapes/ganesha.svg"); }
+.art-linga { --shape: url("../assets/shapes/linga.svg"); }
+.art-ring-of-fire { --shape: url("../assets/shapes/ring-of-fire.svg"); }
+.art-ripples { --shape: url("../assets/shapes/ripples.svg"); }
+.art-storm-trident { --shape: url("../assets/shapes/storm-trident.svg"); }
+.art-veena { --shape: url("../assets/shapes/veena.svg"); }
 
 /* --------------------------------------
    THE HOVER FLOOD (KEPT)

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Temple window lattice; the tile repeats both ways -->
+  <g fill="none" stroke-width="3">
+  <path stroke="#9A7B5B" d="M60 0 L120 60 L60 120 L0 60Z"/>
+  <g stroke="#F2B705"><circle r="22"/><circle cx="120" r="22"/><circle cy="120" r="22"/><circle cx="120" cy="120" r="22"/></g>
+  <g stroke="#E03C31" transform="translate(60 60)"><circle r="12"/>
+    <g transform="rotate(0)"><path d="M0 -60 L17 -17 L0 0"/><path d="M0 -60 L-17 -17"/></g>
+    <g transform="rotate(90)"><path d="M0 -60 L17 -17 L0 0"/><path d="M0 -60 L-17 -17"/></g>
+    <g transform="rotate(180)"><path d="M0 -60 L17 -17 L0 0"/><path d="M0 -60 L-17 -17"/></g>
+    <g transform="rotate(270)"><path d="M0 -60 L17 -17 L0 0"/><path d="M0 -60 L-17 -17"/></g></g>
+  </g>
+</svg>

@@ -176,8 +176,8 @@ document.addEventListener('DOMContentLoaded', () => {
         titleEl.textContent = card.dataset.title;
         
         const bgSvg = card.dataset.bgSvg;
-        const randomBg = Math.floor(Math.random() * 6) + 1;
-        readerBg.className = `reading-bg bauhaus-bg-${randomBg}`;
+        const randomBg = Math.floor(Math.random() * 4) + 1;
+        readerBg.className = `reading-bg reader-bg-${randomBg}`;
         readerBg.style.backgroundImage = '';
 
         if (bgSvg) {

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1000 -1000 2000 2000">
+  <!-- Om with sound rings spreading from it -->
+  <path transform="translate(-118 -118) scale(1.18)" d="M133.1 140.8Q128.6 140.8 124.5 138.8Q120.4 136.9 116.9 133.5Q113.4 130.2 110.7 126.2L116.2 121.4Q118.8 124.1 121.6 125.8Q124.4 127.6 128 127.6Q131 127.6 133.3 126.2Q135.5 124.7 137 122.2Q138.5 119.7 139.2 116.8Q139.9 113.8 139.9 110.8Q139.9 107.6 139.1 104.8Q138.2 101.9 136.5 100.1Q134.8 98.4 132.4 98.4Q130.1 98.4 128.2 99.9Q126.4 101.5 124.8 104Q123.2 106.5 121.5 109.3Q119.8 112 117.7 114.6Q115.5 117.1 112.6 118.7Q109.7 120.3 105.5 120.3Q102.1 120.3 99.2 119.3Q99.3 119.4 99.5 119.7Q102.1 122.7 103.5 126.5Q104.8 130.3 104.8 134.1Q104.8 139.4 102.2 143.4Q99.6 147.4 95 149.6Q90.4 151.9 84.6 151.9Q76.4 151.9 69.7 147.5Q63 143.1 57.6 134.9Q52.3 126.8 48 115.2L55.3 112.1Q58.6 120.2 62.3 125.8Q66 131.4 70.4 134.3Q74.7 137.2 79.9 137.2Q85.8 137.2 89 134.1Q92.3 130.9 92.3 126.3Q92.3 122.7 90.6 119.4Q89.7 117.9 88.4 116.4Q84.2 118.5 78.6 120.5L71.2 106.9Q82 103.7 86.9 100.2Q91.8 96.6 91.8 93.5Q91.8 90.9 90.1 89.8Q88.4 88.6 85.7 88.6Q82.5 88.6 78.3 90Q74.1 91.4 69.8 93.6L62.3 79.1Q66.7 76.9 71.1 75.9Q75.6 74.8 79.7 74.8Q84.6 74.8 88.9 77.1Q93.2 79.3 96.8 83.6Q99.2 86.6 100.7 90.4Q102.1 94.2 102.1 98.2Q102.1 105.5 96.8 110.7Q100.5 110.5 103.1 108.8Q105.8 107 107.8 104.2Q109.8 101.4 111.6 98.2Q113.4 94.9 115.4 92.1Q117.5 89.3 120.4 87.5Q123.2 85.7 127.5 85.7Q132.2 85.7 136.5 88.2Q140.8 90.8 144.1 95.1Q147.6 99.5 149.8 105Q152 110.5 152 117.3Q152 123.7 149.8 129.1Q147.6 134.4 143.4 137.6Q139.2 140.8 133.1 140.8ZM114.7 77.9Q107.7 77.9 102.3 74.9Q96.9 72 93.2 67Q89.5 61.9 87.5 55.3L95.2 52.5Q97.5 59.2 101.6 63Q105.7 66.8 112.3 66.8Q118.6 66.8 122.6 62.9Q126.5 59.1 128 51.2L141.5 54.8Q140.2 61.9 136.6 67.1Q133.1 72.3 127.6 75.1Q122.1 77.9 114.7 77.9ZM112 61.5Q109.1 61.5 107.3 59.9Q105.5 58.2 105.5 54.8Q105.5 51.4 107.3 49.8Q109.1 48.1 112 48.1Q114.9 48.1 116.6 49.8Q118.3 51.4 118.3 54.8Q118.3 58.2 116.6 59.9Q114.9 61.5 112 61.5Z" fill="#E03C31"/>
+  <g fill="none">
+    <circle r="84" stroke="#F2B705" stroke-width="8"/>
+    <circle r="114" stroke="#E85D04" stroke-width="3"/>
+    <circle r="144" stroke="#4F8FBF" stroke-width="4" stroke-dasharray="3 10"/>
+    <circle r="174" stroke="#F2B705" stroke-width="8"/>
+    <circle r="204" stroke="#E85D04" stroke-width="3"/>
+    <circle r="234" stroke="#4F8FBF" stroke-width="4" stroke-dasharray="3 10"/>
+    <circle r="264" stroke="#F2B705" stroke-width="8"/>
+    <circle r="294" stroke="#E85D04" stroke-width="3"/>
+    <circle r="324" stroke="#4F8FBF" stroke-width="4" stroke-dasharray="3 10"/>
+    <circle r="354" stroke="#F2B705" stroke-width="8"/>
+    <circle r="384" stroke="#E85D04" stroke-width="3"/>
+    <circle r="414" stroke="#4F8FBF" stroke-width="4" stroke-dasharray="3 10"/>
+    <circle r="444" stroke="#F2B705" stroke-width="8"/>
+    <circle r="474" stroke="#E85D04" stroke-width="3"/>
+    <circle r="504" stroke="#4F8FBF" stroke-width="4" stroke-dasharray="3 10"/>
+    <circle r="534" stroke="#F2B705" stroke-width="8"/>
+    <circle r="564" stroke="#E85D04" stroke-width="3"/>
+    <circle r="594" stroke="#4F8FBF" stroke-width="4" stroke-dasharray="3 10"/>
+    <circle r="624" stroke="#F2B705" stroke-width="8"/>
+    <circle r="654" stroke="#E85D04" stroke-width="3"/>
+    <circle r="684" stroke="#4F8FBF" stroke-width="4" stroke-dasharray="3 10"/>
+    <circle r="714" stroke="#F2B705" stroke-width="8"/>
+    <circle r="744" stroke="#E85D04" stroke-width="3"/>
+    <circle r="774" stroke="#4F8FBF" stroke-width="4" stroke-dasharray="3 10"/>
+    <circle r="804" stroke="#F2B705" stroke-width="8"/>
+    <circle r="834" stroke="#E85D04" stroke-width="3"/>
+    <circle r="864" stroke="#4F8FBF" stroke-width="4" stroke-dasharray="3 10"/>
+    <circle r="894" stroke="#F2B705" stroke-width="8"/>
+    <circle r="924" stroke="#E85D04" stroke-width="3"/>
+    <circle r="954" stroke="#4F8FBF" stroke-width="4" stroke-dasharray="3 10"/>
+    <circle r="984" stroke="#F2B705" stroke-width="8"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 400">
+  <!-- Rows of river waves; the tile repeats sideways -->
+  
+  <path d="M-30 24 q15 -24 30 0 t30 0 t30 0 t30 0 t30 0 t30 0" fill="none" stroke="#4F8FBF" stroke-width="6" opacity="0.50"/>
+  <path d="M-30 72 q15 -24 30 0 t30 0 t30 0 t30 0 t30 0 t30 0" fill="none" stroke="#F2B705" stroke-width="7.6" opacity="0.57"/>
+  <path d="M-30 120 q15 -24 30 0 t30 0 t30 0 t30 0 t30 0 t30 0" fill="none" stroke="#4F8FBF" stroke-width="9.2" opacity="0.64"/>
+  <path d="M-30 168 q15 -24 30 0 t30 0 t30 0 t30 0 t30 0 t30 0" fill="none" stroke="#4F8FBF" stroke-width="10.8" opacity="0.71"/>
+  <path d="M-30 216 q15 -24 30 0 t30 0 t30 0 t30 0 t30 0 t30 0" fill="none" stroke="#F2B705" stroke-width="12.4" opacity="0.78"/>
+  <path d="M-30 264 q15 -24 30 0 t30 0 t30 0 t30 0 t30 0 t30 0" fill="none" stroke="#4F8FBF" stroke-width="14" opacity="0.85"/>
+  <path d="M-30 312 q15 -24 30 0 t30 0 t30 0 t30 0 t30 0 t30 0" fill="none" stroke="#4F8FBF" stroke-width="15.6" opacity="0.92"/>
+  <path d="M-30 360 q15 -24 30 0 t30 0 t30 0 t30 0 t30 0 t30 0" fill="none" stroke="#F2B705" stroke-width="17.2" opacity="0.99"/>
+</svg>

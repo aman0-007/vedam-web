@@ -28,6 +28,16 @@ test('every file in the text list exists and is saved for offline use', () => {
     expect(new Set(texts.map(text => text.id)).size).toBe(texts.length);
 });
 
+test('every picture a stylesheet uses exists and is saved for offline', () => {
+    const saved = read('sw.js');
+    for (const sheet of readdirSync(join(root, 'css'))) {
+        for (const [, file] of read(`css/${sheet}`).matchAll(/url\('\.\.\/([^']+)'\)/g)) {
+            expect(existsSync(join(root, file)), `${file} is missing`).toBe(true);
+            expect(saved, `${file} is not in sw.js`).toContain(`'./${file}'`);
+        }
+    }
+});
+
 test('every card has its own shape and its own colour', () => {
     const colours = read('css/variables.css');
     for (const text of texts) {

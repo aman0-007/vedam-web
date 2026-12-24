@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 200 200">
+  <!-- Setting sun with rings of light -->
+  <circle r="60" fill="#E03C31"/>
+  <g fill="none" stroke="#E85D04"><circle r="70" stroke-width="4"/><circle r="81" stroke-width="2.6"/><circle r="91" stroke-width="1.6"/></g>
+</svg>

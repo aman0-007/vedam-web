@@ -1,7 +1,7 @@
 // sw.js
 
 // Bump this on every release. Texts, code and styles are downloaded again.
-const CACHE_NAME = 'vedam-v25';
+const CACHE_NAME = 'vedam-v26';
 
 // Artwork is ~8 MB, so it is kept between releases. Bump this ONLY when an image changes.
 const ART_CACHE = 'vedam-art-v2';
@@ -240,24 +240,74 @@ const ART_TO_CACHE = [
 // 'reload' skips the browser's HTTP cache, so a new release never stores old files
 const fresh = (url) => new Request(url, { cache: 'reload' });
 
+const addWithRetry = async (cache, url, retries = 1, useFresh = true) => {
+    let lastError;
+    for (let attempt = 0; attempt <= retries; attempt++) {
+        try {
+            await cache.add(useFresh ? fresh(url) : url);
+            return;
+        } catch (error) {
+            lastError = error;
+        }
+    }
+    throw lastError;
+};
+
+// Runs tasks with a small concurrency limit so phones are not flooded with 170+ requests at once
+const runPool = async (items, limit, task) => {
+    const results = new Array(items.length);
+    let next = 0;
+    const workers = Array.from({ length: Math.min(limit, items.length) }, async () => {
+        while (next < items.length) {
+            const index = next++;
+            try {
+                results[index] = { status: 'fulfilled', value: await task(items[index]) };
+            } catch (reason) {
+                results[index] = { status: 'rejected', reason };
+            }
+        }
+    });
+    await Promise.all(workers);
+    return results;
+};
+
+// Skips files already saved in this release's cache so a retried install resumes where it stopped
+const cacheCore = async () => {
+    const cache = await caches.open(CACHE_NAME);
+    const results = await runPool(ASSETS_TO_CACHE, 8, async (url) => {
+        if (!(await cache.match(url))) await addWithRetry(cache, url, 1, true);
+    });
+    const failed = results.find(result => result.status === 'rejected');
+    if (failed) throw failed.reason;
+};
+
 const cacheArt = async () => {
     const cache = await caches.open(ART_CACHE);
-    await Promise.allSettled(ART_TO_CACHE.map(async (url) => {
-        if (!(await cache.match(url))) await cache.add(fresh(url));
-    }));
+    await runPool(ART_TO_CACHE, 6, async (url) => {
+        if (!(await cache.match(url))) await addWithRetry(cache, url, 1, true);
+    });
 };
 
 const cacheFonts = async () => {
     try {
         const cache = await caches.open(FONT_CACHE);
-        if (await cache.match(FONT_CSS, { ignoreVary: true })) return;
+        const cachedCss = await cache.match(FONT_CSS, { ignoreVary: true });
+        if (cachedCss && cachedCss.type !== 'opaque') {
+            const css = await cachedCss.text();
+            const fontUrls = [...new Set(css.match(/https:\/\/fonts\.gstatic\.com\/[^)'"]+/g) || [])];
+            if (fontUrls.length > 0 && (await Promise.all(fontUrls.map(url => cache.match(url)))).every(Boolean)) return;
+        }
 
         const response = await fetch(FONT_CSS);
         if (!response.ok) return;
         const css = await response.clone().text();
         const fontUrls = [...new Set(css.match(/https:\/\/fonts\.gstatic\.com\/[^)'"]+/g) || [])];
-        await Promise.all(fontUrls.map(url => cache.add(url)));
-        await cache.put(FONT_CSS, response);
+        const results = await Promise.allSettled(fontUrls.map(async (url) => {
+            if (!(await cache.match(url))) await addWithRetry(cache, url, 1, false);
+        }));
+        if (results.every(result => result.status === 'fulfilled')) {
+            await cache.put(FONT_CSS, response);
+        }
     } catch (error) {
         // Offline or blocked: fonts are cached on first use instead
     }
@@ -265,9 +315,8 @@ const cacheFonts = async () => {
 
 self.addEventListener('install', (event) => {
     event.waitUntil((async () => {
-        const cache = await caches.open(CACHE_NAME);
-        await cache.addAll(ASSETS_TO_CACHE.map(fresh));
-        await Promise.all([cacheArt(), cacheFonts()]);
+        await Promise.all([cacheCore(), cacheFonts()]);
+        await cacheArt();
     })());
 });
 
@@ -295,22 +344,24 @@ self.addEventListener('activate', (event) => {
     })());
 });
 
-const fontResponse = async (request) => {
+const fontResponse = async (request, track) => {
     const cache = await caches.open(FONT_CACHE);
     const cached = await cache.match(request, { ignoreVary: true });
     if (cached) return cached;
 
     try {
         const response = await fetch(request);
-        // Stylesheets loaded by <link> come back as "opaque", which is still usable
-        if (response.ok || response.type === 'opaque') cache.put(request, response.clone());
+        // Stylesheets loaded without crossorigin come back as "opaque", which is still usable
+        if (response.ok || response.type === 'opaque') {
+            track(cache.put(request, response.clone()).catch(() => {}));
+        }
         return response;
     } catch (error) {
         return new Response('', { status: 404, statusText: 'Font offline' });
     }
 };
 
-const localResponse = async (request) => {
+const localResponse = async (request, track) => {
     const cache = await caches.open(CACHE_NAME);
     const isPage = request.mode === 'navigate';
 
@@ -325,7 +376,9 @@ const localResponse = async (request) => {
 
     try {
         const response = await fetch(request);
-        if (artCache && response.ok) artCache.put(request, response.clone());
+        if (artCache && response.ok) {
+            track(artCache.put(request, response.clone()).catch(() => {}));
+        }
         return response;
     } catch (error) {
         const home = isPage && await cache.match('./index.html');
@@ -337,10 +390,19 @@ const localResponse = async (request) => {
 self.addEventListener('fetch', (event) => {
     if (event.request.method !== 'GET') return;
     const url = new URL(event.request.url);
+    const pending = [];
+    const track = (promise) => pending.push(promise);
 
+    let response;
     if (url.origin === 'https://fonts.googleapis.com' || url.origin === 'https://fonts.gstatic.com') {
-        event.respondWith(fontResponse(event.request));
+        response = fontResponse(event.request, track);
     } else if (url.origin === self.location.origin) {
-        event.respondWith(localResponse(event.request));
+        response = localResponse(event.request, track);
+    } else {
+        return;
     }
+
+    event.respondWith(response);
+    // Called synchronously so browsers keep the worker alive until runtime cache writes finish
+    event.waitUntil(response.then(() => Promise.all(pending)).catch(() => {}));
 });

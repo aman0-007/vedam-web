@@ -81,11 +81,11 @@
 /* SIDEWAYS TEXT (Bauhaus signature) */
 .side-title {
     position: fixed;
-    left: 2%;
+    left: 2.7%;
     top: 50%;
     transform: translateY(-50%) rotate(-90deg);
     transform-origin: left center;
-    font-size: 1rem;
+    font-size: 0.8rem;
     font-weight: 800;
     letter-spacing: 4px;
     text-transform: uppercase;
@@ -96,9 +96,9 @@
 /* THE GRID - TIGHTENED UP */
 .content-grid {
     max-width: 1100px;
-    /* Pushed to the right slightly to balance the vertical line */
-    margin: 6rem auto 6rem 15%; 
-    padding: 0 2rem;
+    margin: 2rem auto 4rem auto;
+    /* Adds a 12% padding buffer on the left so cards don't hit the vertical text */
+    padding: 0 1rem 0 12%;
     display: grid;
     /* Shrinking the cards: reduced minmax from 300px to 220px */
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -116,19 +116,6 @@
     letter-spacing: 2px;
     font-family: var(--font-main);
     text-transform: lowercase;
-}
-
-@media (max-width: 768px) {
-    .side-title {
-        font-size: 0.8rem;
-        left: 2.7%;
-    }
-    
-    .content-grid {
-        margin: 2rem auto 4rem auto;
-        /* Adds a 12% padding buffer on the left so cards don't hit the vertical text */
-        padding: 0 1rem 0 12%; 
-    }
 }
 
 /* UPDATE NOTICE (sits below the reader, so it never interrupts reading) */

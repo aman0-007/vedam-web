@@ -1,7 +1,7 @@
 /* css/desktop.css */
 /* Wider screens: header, filters and cards share the same left and right edges. */
 
-@media (min-width: 769px) {
+@media (min-width: 769px) and (hover: hover) and (pointer: fine) {
     body {
         --page-width: 1360px;
         /* Space left of the content; the vertical line and side title sit inside it */
@@ -18,6 +18,10 @@
     .logo {
         font-size: 3rem;
         letter-spacing: -1px;
+    }
+
+    .toggle-text {
+        display: inline;
     }
 
     /* LEFT RAIL: stays next to the content instead of at the screen edge */
@@ -126,10 +130,18 @@
         height: 6px;
         margin-bottom: 1.5rem;
     }
+
+    .search-container.expanded {
+        width: 220px;
+    }
+
+    .lang-switch-toggle {
+        right: 4rem;
+    }
 }
 
 /* Close button beside the page rather than in the far corner */
-@media (min-width: 1000px) {
+@media (min-width: 1000px) and (hover: hover) and (pointer: fine) {
     .bauhaus-close {
         top: 2.5rem;
         right: calc(50% - 400px - 70px);

@@ -70,4 +70,29 @@ document.addEventListener('DOMContentLoaded', () => {
             // document.body.innerHTML = "Security Violation"; 
         }
     }, 1000);
+
+    // 6. Disable Two-Finger Pinch Zoom (touch, Safari gestures, trackpad)
+    document.addEventListener('touchstart', (e) => {
+        if (e.touches.length > 1) {
+            e.preventDefault();
+        }
+    }, { passive: false });
+
+    document.addEventListener('touchmove', (e) => {
+        if (e.touches.length > 1) {
+            e.preventDefault();
+        }
+    }, { passive: false });
+
+    ['gesturestart', 'gesturechange', 'gestureend'].forEach(eventType => {
+        document.addEventListener(eventType, (e) => {
+            e.preventDefault();
+        }, { passive: false });
+    });
+
+    document.addEventListener('wheel', (e) => {
+        if (e.ctrlKey) {
+            e.preventDefault();
+        }
+    }, { passive: false });
 });

@@ -10,6 +10,7 @@
 }
 
 .toggle-text {
+    display: none;
     font-size: 0.85rem;
     font-weight: 800;
     letter-spacing: 2px;
@@ -51,10 +52,4 @@ body.dark-theme .toggle-block {
 .brutalist-toggle:active .toggle-track {
     box-shadow: 0px 0px 0px var(--border-color);
     transform: translate(4px, 4px);
-}
-
-@media (max-width: 768px) {
-    .toggle-text {
-        display: none; /* Hide text on smaller screens */
-    }
 }

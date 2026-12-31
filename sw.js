@@ -1,7 +1,7 @@
 // sw.js
 
 // Bump this on every release. Texts, code and styles are downloaded again.
-const CACHE_NAME = 'vedam-v27';
+const CACHE_NAME = 'vedam-v28';
 
 // Artwork is ~8 MB, so it is kept between releases. Bump this ONLY when an image changes.
 const ART_CACHE = 'vedam-art-v2';
@@ -95,6 +95,7 @@ const ASSETS_TO_CACHE = [
     './assets/shapes/road.svg',
     './assets/shapes/shield.svg',
     './assets/shapes/storm-trident.svg',
+    './assets/shapes/sun-lotus.svg',
     './assets/shapes/sun.svg',
     './assets/shapes/sunrise.svg',
     './assets/shapes/temple.svg',
@@ -143,6 +144,7 @@ const ASSETS_TO_CACHE = [
     './assets/txts/ganesha-suktam.txt',
     './assets/txts/sarva-devatha-gayatri.txt',
     './assets/txts/swasti-vachaka-sloka.txt',
+    './assets/txts/surya-upanishad.txt',
 
     // Meaning Files
     './assets/meanings/durga-suktam-hi.txt',
@@ -202,7 +204,9 @@ const ASSETS_TO_CACHE = [
     './assets/meanings/sri-rudram-chamakam-hi.txt',
     './assets/meanings/sri-rudram-chamakam-en.txt',
     './assets/meanings/swasti-vachaka-sloka-hi.txt',
-    './assets/meanings/swasti-vachaka-sloka-en.txt'
+    './assets/meanings/swasti-vachaka-sloka-en.txt',
+    './assets/meanings/surya-upanishad-hi.txt',
+    './assets/meanings/surya-upanishad-en.txt'
 ];
 
 // Nice to have offline: one failed image must not block the install

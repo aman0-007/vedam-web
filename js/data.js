@@ -525,5 +525,18 @@ const vedasData = [
         cardShape: "kalash",
         bgSvg: `${SVG_PATH}/kalash-leaves-bg.svg`,
         tags: ["Generic", "Prarthana", "Mantra"]
+    },
+    {
+        id: "41",
+        title: "Surya Upanishad",
+        searchTerms: "सूर्योपनिषत् सूर्य उपनिषद् आदित्य suryopanishad aditya atharvashirsha sun",
+        description: "Upanishad revering the Sun as the Self of all that moves and is still.",
+        txtUrl: `${TXT_PATH}/surya-upanishad.txt`,
+        hiUrl: `${MEANING_PATH}/surya-upanishad-hi.txt`,
+        enUrl: `${MEANING_PATH}/surya-upanishad-en.txt`,
+        hoverColor: "var(--bauhaus-mustard)", // Golden-hued Sun (Hiranyavarna)
+        cardShape: "sun-lotus",
+        bgSvg: `${SVG_PATH}/surya-bg.svg`,
+        tags: ["Surya", "Upanishad", "Sunday"]
     }
 ];

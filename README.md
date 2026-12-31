@@ -6,7 +6,7 @@
 
 **सूक्त · स्तोत्र · उपनिषद्**
 
-Read 40 Suktams, Stotrams and Upanishads in Sanskrit, with Hindi and English meanings. Free, no login, works offline.
+Read 41 Suktams, Stotrams and Upanishads in Sanskrit, with Hindi and English meanings. Free, no login, works offline.
 
 [![Check](https://github.com/aman0-007/vedam-web/actions/workflows/check.yml/badge.svg)](https://github.com/aman0-007/vedam-web/actions/workflows/check.yml)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](index.html)
@@ -23,7 +23,7 @@ Read 40 Suktams, Stotrams and Upanishads in Sanskrit, with Hindi and English mea
 ![Vedam on a laptop and a phone](.github/assets/social-preview.jpg)
 
 - **Vedic accents kept:** the svara marks are shown wherever the text has them.
-- **Word by word:** 29 texts have a full meaning in both Hindi and English.
+- **Word by word:** 30 texts have a full meaning in both Hindi and English.
 - **Works offline:** after the first visit, every text opens without a connection.
 - **Easy on the eyes:** a soft dark mode, adjustable text size, and layouts for phone and desktop.
 
@@ -48,7 +48,7 @@ Read 40 Suktams, Stotrams and Upanishads in Sanskrit, with Hindi and English mea
 | Stotram | Stotrams, Ashtakams and the Hanuman Chalisa |
 | Path | The texts of a Rudram recitation, from the opening prayer to the closing one |
 | Prarthana | Prayers, the Gayatri mantras and the Swasti Vachaka |
-| Upanishad | Isha, Mandukya and Ganapati Atharvashirsham |
+| Upanishad | Isha, Mandukya, Surya and Ganapati Atharvashirsham |
 
 ## Install it
 

@@ -74,7 +74,8 @@ const filterConfig = {
         children: [
             { label: "ISHA", value: "Isha" },
             { label: "MANDUKYA", value: "Mandukya" },
-            { label: "GANAPATI", value: "Atharvashirsham" }
+            { label: "GANAPATI", value: "Atharvashirsham" },
+            { label: "SURYA", value: "Surya Upanishad" }
         ]
     }
 };
